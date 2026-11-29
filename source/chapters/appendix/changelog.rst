@@ -11,12 +11,12 @@ Changelog
 
 .. _v2-7-0:
 
-`2.7.0 <https://github.com/mixxxdj/mixxx/milestone/47>`___ (Unreleased)
+`2.7.0 <https://github.com/mixxxdj/mixxx/milestone/47>`__ (Unreleased)
 --------------------------------------------------------------------------
 
 .. _v2-6-0:
 
-`2.6.0 <https://github.com/mixxxdj/mixxx/milestone/44>`___ (Unreleased)
+`2.6.0 <https://github.com/mixxxdj/mixxx/milestone/44>`__ (Unreleased)
 --------------------------------------------------------------------------
 
 STEM File Support
@@ -606,9 +606,10 @@ Target support
   `#17296 <https://github.com/mixxxdj/mixxx/pull/17296>`__
   `#17300 <https://github.com/mixxxdj/mixxx/pull/17300>`__
   `#15045 <https://github.com/mixxxdj/mixxx/pull/15045>`__
+
 .. _v2-5-7:
 
-`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`___ (unreleased)
+`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`__ (unreleased)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -659,8 +660,13 @@ Library
 * Rekordbox: fix empty USB device and first-open crash in the macOS sandbox
   `#17441 <https://github.com/mixxxdj/mixxx/pull/17441>`__
   `#13624 <https://github.com/mixxxdj/mixxx/issues/13624>`__
-* Recordbox: fix empty library when sorting for key
+* Rekordbox: fix shade of red track color `#17576 <https://github.com/mixxxdj/mixxx/pull/17576>`__
+* Rekordbox: fix importing loop cues
+  `#17578 <https://github.com/mixxxdj/mixxx/pull/17578>`__
+  `#16986 <https://github.com/mixxxdj/mixxx/issues/16986>`__
+* Recordbox and Serato: fix empty library when sorting for key
   `#17484 <https://github.com/mixxxdj/mixxx/pull/17484>`__
+  `#17535 <https://github.com/mixxxdj/mixxx/pull/17535>`__
 * Track table header: throw warning when storing the state fails `#17072 <https://github.com/mixxxdj/mixxx/pull/17072>`__
 * Row colors: fix missing opacity of track colors
   `#17043 <https://github.com/mixxxdj/mixxx/pull/17043>`__
@@ -679,6 +685,9 @@ Library
 * Fix hiding tracks when removing a music directory
   `#17457 <https://github.com/mixxxdj/mixxx/pull/17457>`__
   `#14790 <https://github.com/mixxxdj/mixxx/issues/14790>`__
+* Don't lose the library directory when relinking it into itself
+  `#17561 <https://github.com/mixxxdj/mixxx/pull/17561>`__
+  `#17560 <https://github.com/mixxxdj/mixxx/issues/17560>`__
 
 Engine
 ^^^^^^
@@ -798,9 +807,10 @@ Miscellaneous
 * Fix MIDI learning wizard not showing up
   `#17343 <https://github.com/mixxxdj/mixxx/pull/17343>`__
   `#17155 <https://github.com/mixxxdj/mixxx/issues/17155>`__
+
 .. _v2-5-6:
 
-`2.5.6 <https://github.com/mixxxdj/mixxx/milestone/53>`___ (2026-03-25)
+`2.5.6 <https://github.com/mixxxdj/mixxx/milestone/53>`__ (2026-03-25)
 --------------------------------------------------------------------------
 
 Library
@@ -908,16 +918,17 @@ Miscellaneous
 * Num deck streamline
   `#14112 <https://github.com/mixxxdj/mixxx/pull/14112>`__
   `#16009 <https://github.com/mixxxdj/mixxx/pull/16009>`__
+
 .. _v2-5-5:
 
-`2.5.5 <https://github.com/mixxxdj/mixxx/milestone/53>`___ (skipped)
+`2.5.5 <https://github.com/mixxxdj/mixxx/milestone/53>`__ (skipped)
 -----------------------------------------------------------------------
 
 Note: Version 2.5.5 has been skipped following an issue in the release workflow.
 
 .. _v2-5-4:
 
-`2.5.4 <https://github.com/mixxxdj/mixxx/milestone/51>`___ (2025-12-14)
+`2.5.4 <https://github.com/mixxxdj/mixxx/milestone/51>`__ (2025-12-14)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -1059,9 +1070,10 @@ Misc
 * Fix possible crash due to division by zereo in waveform code
   `#15738 <https://github.com/mixxxdj/mixxx/pull/15738>`__
   `#15737 <https://github.com/mixxxdj/mixxx/issues/15737>`__
+
 .. _v2-5-3:
 
-`2.5.3 <https://github.com/mixxxdj/mixxx/milestone/50>`___ (2025-09-02)
+`2.5.3 <https://github.com/mixxxdj/mixxx/milestone/50>`__ (2025-09-02)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -1148,9 +1160,10 @@ Misc
 * Fix column header text assignment `#14944 <https://github.com/mixxxdj/mixxx/pull/14944>`__
 * Remove runtime assert to not risk crashes `#15000 <https://github.com/mixxxdj/mixxx/pull/15000>`__
 * Tracks: prevent reorder with Alt keys when model (playlist) is locked `#15135 <https://github.com/mixxxdj/mixxx/pull/15135>`__
+
 .. _v2-5-2:
 
-`2.5.2 <https://github.com/mixxxdj/mixxx/milestone/49>`___ (2025-06-13)
+`2.5.2 <https://github.com/mixxxdj/mixxx/milestone/49>`__ (2025-06-13)
 --------------------------------------------------------------------------
 
 Library
@@ -1253,9 +1266,10 @@ Misc
 * Update cue & play indicators on paused decks when switching cue mode
   `14930 <https://github.com/mixxxdj/mixxx/pull/14930>`__
   `9928 <https://github.com/mixxxdj/mixxx/issues/9928>`__
+
 .. _v2-5-1:
 
-`2.5.1 <https://github.com/mixxxdj/mixxx/milestone/45>`___ (2025-04-27)
+`2.5.1 <https://github.com/mixxxdj/mixxx/milestone/45>`__ (2025-04-27)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -1477,9 +1491,10 @@ Target support
 * Handle new " / " from taglib 2.0
   `#12854 <https://github.com/mixxxdj/mixxx/pull/12854>`__
   `#12790 <https://github.com/mixxxdj/mixxx/issues/12790>`__
+
 .. _v2-5-0:
 
-`2.5.0 <https://github.com/mixxxdj/mixxx/issues?q=milestone%3A2.5.0>`___ (2024-12-24)
+`2.5.0 <https://github.com/mixxxdj/mixxx/issues?q=milestone%3A2.5.0>`__ (2024-12-24)
 ----------------------------------------------------------------------------------------
 
 Modernized Platform: Update to Qt6
@@ -1868,9 +1883,10 @@ Target support
 * Disable warning in lib/apple code `#13522 <https://github.com/mixxxdj/mixxx/pull/13522>`__
 * GitHub CI: Use retry loop for CPack to work around macOS issue `#13991 <https://github.com/mixxxdj/mixxx/pull/13991>`__
 * Github CI: Enable ``WARNINGS_FATAL`` on macOS, too `#11905 <https://github.com/mixxxdj/mixxx/pull/11905>`__
+
 .. _v2-4-2:
 
-`2.4.2 <https://github.com/mixxxdj/mixxx/milestone/43?closed=1>`___ (2024-11-26)
+`2.4.2 <https://github.com/mixxxdj/mixxx/milestone/43?closed=1>`__ (2024-11-26)
 -----------------------------------------------------------------------------------
 
 Controller Mappings
@@ -2002,9 +2018,10 @@ Fixes
 * Fix waveform EQ High&Mid visualization
   `#13923 <https://github.com/mixxxdj/mixxx/pull/13923>`__
   `#13922 <https://github.com/mixxxdj/mixxx/issues/13922>`__
+
 .. _v2-4-1:
 
-`2.4.1 <https://github.com/mixxxdj/mixxx/milestone/41?closed=1>`___ (2024-05-08)
+`2.4.1 <https://github.com/mixxxdj/mixxx/milestone/41?closed=1>`__ (2024-05-08)
 -----------------------------------------------------------------------------------
 
 Controller Mappings
@@ -2131,9 +2148,10 @@ Miscellaneous
   `#13055 <https://github.com/mixxxdj/mixxx/issues/13055>`__
   `#13073 <https://github.com/mixxxdj/mixxx/pull/13073>`__
 * Fix hid addOutput
+
 .. _v2-4-0:
 
-`2.4.0 <https://github.com/mixxxdj/mixxx/milestone/15?closed=1>`___ (2024-02-16)
+`2.4.0 <https://github.com/mixxxdj/mixxx/milestone/15?closed=1>`__ (2024-02-16)
 -----------------------------------------------------------------------------------
 
 Music Library: Tracks Table & Track Menu
