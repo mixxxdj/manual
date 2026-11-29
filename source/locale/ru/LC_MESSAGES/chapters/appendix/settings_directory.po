@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mixxx 2.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-24 16:26+0100\n"
+"POT-Creation-Date: 2026-11-29 13:51+0100\n"
 "PO-Revision-Date: 2022-09-05 05:59+0000\n"
 "Language-Team: Russian (https://app.transifex.com/mixxx-dj-software/teams/7734/ru/)\n"
 "MIME-Version: 1.0\n"
@@ -339,8 +339,8 @@ msgstr ""
 msgid ""
 "All controller mappings you stored. This can be downloaded and :ref:`self-"
 "built mappings <advanced-controller>`, as well as built-in mappings that you"
-" modified in :guilabel:`Preferences` > :guilabel:`Controllers` > "
-":guilabel:`YourController` manually or with the MIDI Wizard."
+" modified in :menuselection:`Preferences --> Controllers --> YourController`"
+" manually or with the MIDI Wizard."
 msgstr ""
 
 #: ../../chapters/appendix/settings_directory.rst:60
@@ -397,7 +397,7 @@ msgstr ""
 
 #: ../../chapters/appendix/settings_directory.rst:78
 msgid ""
-"This is used under macOS to track which files Mixxx will have access to"
+"This is used under macOS to track which files Mixxx will have access to."
 msgstr ""
 
 #: ../../chapters/appendix/settings_directory.rst:80
@@ -405,5 +405,7 @@ msgid "**soundconfig.xml**"
 msgstr ""
 
 #: ../../chapters/appendix/settings_directory.rst:81
-msgid "Sound device configuration from Preferences > Sound Hardware"
+msgid ""
+"Sound device configuration from :menuselection:`Preferences --> Sound "
+"Hardware`."
 msgstr ""

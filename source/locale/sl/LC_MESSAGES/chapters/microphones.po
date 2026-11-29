@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mixxx 2.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-25 07:47+0200\n"
+"POT-Creation-Date: 2026-11-29 13:51+0100\n"
 "PO-Revision-Date: 2022-09-05 05:58+0000\n"
 "Last-Translator: Daniel Schürmann <daschuer@mixxx.org>, 2022\n"
 "Language-Team: Slovenian (https://app.transifex.com/mixxx-dj-software/teams/7734/sl/)\n"
@@ -469,7 +469,7 @@ msgstr ""
 #: ../../chapters/microphones.rst:190
 msgid ""
 "**macOS**: `Audacity "
-"<https://support.audacityteam.org/troubleshooting/solving-recording-"
+"<https://support.audacityteam.org/au3/troubleshooting/solving-recording-"
 "problems/latency-compensation>`_"
 msgstr ""
 
@@ -776,8 +776,8 @@ msgstr ""
 
 #: ../../chapters/microphones.rst:432
 msgid ""
-":guilabel:`Off`: When you speak through the microphone, the music  volume "
-"does not reduce."
+":guilabel:`Duck`/:guilabel:`Off`: When you speak through the microphone, the"
+" music  volume does not reduce."
 msgstr ""
 
 #: ../../chapters/microphones.rst:433
