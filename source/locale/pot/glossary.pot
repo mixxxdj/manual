@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mixxx 2.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-25 07:47+0200\n"
+"POT-Creation-Date: 2026-11-29 13:51+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -432,6 +432,18 @@ msgstr ""
 msgid "Icecast is free and :term:`open-source` software that allows digital audio content to be broadcast to and from media player software, enabling the creation of Internet radio stations. Unlike :term:`Shoutcast <shoutcast>`, the software provides the ability to stream in free file formats like :term:`Ogg Vorbis` and run your own directory server."
 msgstr ""
 
+#: ../../glossary.rst:542
+msgid "JACK"
+msgstr ""
+
+#: ../../glossary.rst:543
+msgid "JACK Audio Connection Kit"
+msgstr ""
+
+#: ../../glossary.rst:545
+msgid "JACK is a professional sound serve API that provides real-time, low-latency connections for both audio and MIDI data between applications."
+msgstr ""
+
 #: ../../glossary.rst:305
 msgid "kbps"
 msgstr ""
@@ -514,6 +526,18 @@ msgstr ""
 
 #: ../../glossary.rst:244
 msgid "Used when describing audio compression algorithms, a lossy algorithm is one which results in a loss in audio quality when used."
+msgstr ""
+
+#: ../../glossary.rst:528
+msgid "LV2"
+msgstr ""
+
+#: ../../glossary.rst:529
+msgid "LADSPA Version 2"
+msgstr ""
+
+#: ../../glossary.rst:531
+msgid "LV2 is a replacement for the older :term:`LADSPA` :term:`API` for creating music plugins for handling audio filters and effects."
 msgstr ""
 
 #: ../../glossary.rst:500
@@ -772,15 +796,15 @@ msgstr ""
 msgid "The address that defines the route to a file on an Internet server. URLs are typed into a Web browser to access Web pages and files, and URLs are embedded within the pages themselves as hypertext links. One example of a URL is `<https://mixxx.org>`_ ."
 msgstr ""
 
-#: ../../glossary.rst:528
+#: ../../glossary.rst:533
 msgid "USB"
 msgstr ""
 
-#: ../../glossary.rst:529
+#: ../../glossary.rst:534
 msgid "Universal Serial Bus"
 msgstr ""
 
-#: ../../glossary.rst:531
+#: ../../glossary.rst:536
 msgid "USB is an industry standard for cables, connectors and protocols and used for lots of consumer hardware. If an :term:`audio interface` is \"USB class compliant\", this means it can be used on all major :term:`operating systems <operating system>` without special drivers (on Windows, special drivers might still be necessary to use the :term:`ASIO` sound :term:`API` though)."
 msgstr ""
 
