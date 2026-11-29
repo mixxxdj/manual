@@ -654,8 +654,13 @@ Library
 * Rekordbox: fix empty USB device and first-open crash in the macOS sandbox
   `#17441 <https://github.com/mixxxdj/mixxx/pull/17441>`__
   `#13624 <https://github.com/mixxxdj/mixxx/issues/13624>`__
-* Recordbox: fix empty library when sorting for key
+* Rekordbox: fix shade of red track color `#17576 <https://github.com/mixxxdj/mixxx/pull/17576>`__
+* Rekordbox: fix importing loop cues
+  `#17578 <https://github.com/mixxxdj/mixxx/pull/17578>`__
+  `#16986 <https://github.com/mixxxdj/mixxx/issues/16986>`__
+* Recordbox and Serato: fix empty library when sorting for key
   `#17484 <https://github.com/mixxxdj/mixxx/pull/17484>`__
+  `#17535 <https://github.com/mixxxdj/mixxx/pull/17535>`__
 * Track table header: throw warning when storing the state fails `#17072 <https://github.com/mixxxdj/mixxx/pull/17072>`__
 * Row colors: fix missing opacity of track colors
   `#17043 <https://github.com/mixxxdj/mixxx/pull/17043>`__
@@ -674,6 +679,9 @@ Library
 * Fix hiding tracks when removing a music directory
   `#17457 <https://github.com/mixxxdj/mixxx/pull/17457>`__
   `#14790 <https://github.com/mixxxdj/mixxx/issues/14790>`__
+* Don't lose the library directory when relinking it into itself
+  `#17561 <https://github.com/mixxxdj/mixxx/pull/17561>`__
+  `#17560 <https://github.com/mixxxdj/mixxx/issues/17560>`__
 
 Engine
 ^^^^^^
