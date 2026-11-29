@@ -59,7 +59,7 @@ Content
 **controllers**
     All controller mappings you stored. This can be downloaded and :ref:`self-built
     mappings <advanced-controller>`, as well as built-in mappings that you modified in
-    :guilabel:`Preferences` > :guilabel:`Controllers` > :guilabel:`YourController`
+    :menuselection:`Preferences --> Controllers --> YourController`
     manually or with the MIDI Wizard.
 
 **effects.xml**
@@ -89,4 +89,4 @@ Content
     start Mixxx.
 
 **soundconfig.xml**
-    Sound device configuration from Preferences > Sound Hardware
+    Sound device configuration from :menuselection:`Preferences --> Sound Hardware`.

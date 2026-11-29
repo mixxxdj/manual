@@ -187,7 +187,7 @@ measure the round trip latency. These programs are recommended on each
 * **GNU/Linux**:
   `jack_iodelay <https://linuxmusicians.com/viewtopic.php?t=8022>`_
 * **Windows**: `RTL Utility  <https://oblique-audio.com/rtl-utility.php>`_
-* **macOS**: `Audacity <https://support.audacityteam.org/troubleshooting/solving-recording-problems/latency-compensation>`_
+* **macOS**: `Audacity <https://support.audacityteam.org/au3/troubleshooting/solving-recording-problems/latency-compensation>`_
 
 .. TODO: Uncomment when this diagram is added.
   .. figure:: ../_static/latency-measurement.png
@@ -429,7 +429,7 @@ While using Mixxx with a microphone, you might want the music to automatically f
 The :guilabel:`Strength` knob adjusts the microphone talkover ducking strength and its behaviour depends on any of the Microphone talkover modes described below.
 Clicking  on the :guilabel:`Auto` button will switch it to any of three modes:
 
-   * :guilabel:`Off`: When you speak through the microphone, the music  volume does not reduce.
+   * :guilabel:`Duck`/:guilabel:`Off`: When you speak through the microphone, the music  volume does not reduce.
    * :guilabel:`Auto`: When you speak through the microphone, the music volume will be reduced when Mixxx detects your voice. You can adjust the amount by which the volume is automatically reduced with the Strength knob.
    * :guilabel:`Manual`:In this mode, the music will play at the volume set by the Strength knob whenever the microphone Talk button is active, regardless of the volume coming through the microphone input. When you speak through your microphone, set the volume to which the music should reduce by turning the Strength knob to a level that suits you. When you disable Talk mode, the music will return to the regular volume
 
