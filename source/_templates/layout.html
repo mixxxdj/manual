@@ -1,4 +1,10 @@
 {% extends "!layout.html" %}
+{% block extrahead %}
+{{ super() }}
+{% if current_version and latest_version and current_version != latest_version %}
+<meta name="robots" content="noindex, follow" />
+{% endif %}
+{% endblock %}
 {% block content %}
 {% if current_version and latest_version and current_version != latest_version %}
 <div class="rst-content">
@@ -18,4 +24,4 @@
 </div>
 {% endif %}
 {{ super() }}
-{% endblock %}%
+{% endblock %}
