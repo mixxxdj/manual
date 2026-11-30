@@ -2796,11 +2796,13 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
                    [PreviewDeckN],reset_key
                    [SamplerN],reset_key
 
-   Resets the key to the original track key.
+   Resets the key to the original track key. If this deck is the key leader, key sync stays on and the other synced decks follow. Otherwise, key sync turns off.
 
    :range: binary
 
    .. versionadded:: 2.0.0
+   .. versionchanged:: 2.7.0
+      The key leader keeps key sync. Any other deck turns key sync off.
 
 
 .. mixxx:control:: [ChannelN],reverse
@@ -3103,15 +3105,42 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
       2     Deck is sync leader
       ===== =============================
 
+.. mixxx:control:: [ChannelN],match_key
+                   [PreviewDeckN],match_key
+                   [SamplerN],match_key
+
+   Matches the musical key once. This does not turn on :mixxx:coref:`sync_key <[ChannelN],sync_key>` and does not make this deck the key leader. Both decks need a detected key.
+
+   :range: binary
+   :feedback: Key display
+
+   .. versionadded:: 2.7.0
+
+
 .. mixxx:control:: [ChannelN],sync_key
                    [PreviewDeckN],sync_key
                    [SamplerN],sync_key
 
-   :feedback: Key value widget
+   Matches the musical key and turns key sync on. The first deck to sync becomes the key leader and keeps its own key. If another deck is already the leader, this deck matches that leader. Hold to keep key sync on. Turning key sync off removes the crown.
 
-   Match musical key.
+   :range: binary
+   :feedback: Key sync button stays lit while key sync is on.
 
    .. versionadded:: 2.0.0
+   .. versionchanged:: 2.7.0
+      Key sync stays on when the button is held. A one-shot match is :mixxx:coref:`match_key <[ChannelN],match_key>`.
+
+
+.. mixxx:control:: [ChannelN],sync_key_leader
+                   [PreviewDeckN],sync_key_leader
+                   [SamplerN],sync_key_leader
+
+   Sets this deck as the key leader. This also turns key sync on and does not change this deck's key. Only one deck can be the key leader. Other decks with key sync on match this key.
+
+   :range: binary
+   :feedback: Crown lit on the key leader.
+
+   .. versionadded:: 2.7.0
 
 
 .. mixxx:control:: [ChannelN],track_color

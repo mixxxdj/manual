@@ -150,7 +150,7 @@ The key displays the current musical key of the loaded track after pitch shiftin
 Clicking the key will expand it to reveal more options:
 
   * **Pitch Control**: This changes the track pitch independent of the tempo. Left-clicking the :guilabel:`-` button decreases the pitch by one semitone. Right-clicking it decreases the pitch by 10 cents. Left-clicking the :guilabel:`+` button increases the pitch by one semitone. Right-clicking it increases the pitch by 10 cents.
-  * **Sync and Reset Key**: Left-clicking the :guilabel:`MATCH` button sets the key to a pitch that allows harmonic transition from the other track. It requires a detected key on both involved decks. Right-clicking it resets the key to the original track key.
+  * **Key sync**: Left-clicking :guilabel:`Sync` matches this deck to the key leader. The first deck to turn sync on becomes the leader and keeps its own key. Hold the button to keep matching when the leader's pitch changes. Left-clicking :guilabel:`Match` sets the pitch to a compatible key of the other track and does not turn key sync on. Right-clicking :guilabel:`Match` resets the key to the original track key. On Deere, Tango, and Shade, left-click the key button to sync and right-click it to reset the key. See :ref:`harmonic-mixing`.
 
 **Cover Art**
   The cover art of the track loaded into the deck is displayed on the left side of the track. This is the same as the cover art that is shown under the :guilabel:`Cover Art` column heading in the :ref:`Mixxx library <library-tracks>`.

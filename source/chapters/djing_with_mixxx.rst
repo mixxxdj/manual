@@ -227,12 +227,58 @@ mixshare archive`_.
 .. _the mixshare archive: https://web.archive.org/web/20161123191234/http://www.mixshare.com/wiki/doku.php?id=harmonic_mixing
 
 Mixxx has two features to help you with harmonic mixing. The first is a
-:term:`key lock`. When it is active changing the speed of a track won't affect
+:term:`key lock`. When it is active, changing the speed of a track won't affect
 the key. To enable :term:`key lock`, click the :guilabel:`key lock` button in
 the :ref:`interface-button-grid`. The second is that Mixxx can automatically
 detect the key of a track and will display it in the library and the decks. The
 notation which is used to display a key can be changed in :ref:`Key Detection
 Preferences <configuration-key-detection>`.
+
+Key sync is separate from key lock. Key lock keeps the pitch steady when you
+change the speed. Key sync changes the pitch so the track matches another
+deck's key. The original key stored in the file is not changed.
+
+To turn on key sync, click and hold the :guilabel:`Sync` button in the key
+controls. You'll know key sync is on because the button stays lit. The first
+deck to turn key sync on becomes the key leader and keeps its own key. The
+crown shows which deck is the leader, and only one deck can have it. Another
+deck with key sync on matches the leader. Changing the pitch of the leader
+changes the key of the other decks that have key sync on. Turning key sync off
+removes the crown, but it does not change that deck's key.
+
+Click the crown to make that deck the key leader. Key sync turns on, and the
+deck keeps its key. Clicking the crown while it is already lit leaves it on.
+
+LateNight also has a :guilabel:`Match` button. Left-click it to set the pitch
+to a key that allows a harmonic transition from the other track. Both decks
+need a detected key. This matches once and does not turn key sync on.
+Right-click :guilabel:`Match` to reset the key to the original track key. If
+that deck is the key leader, key sync stays on and the other synced decks
+follow. If it is not the leader, key sync turns off. While key sync is already
+on, right-clicking :guilabel:`Sync` does nothing. While it is off, hold the
+right button the same way as a left-click.
+
+On Deere, Tango, and Shade, one key button is used for sync. Left-click it
+the same way as the LateNight :guilabel:`Sync` button, and right-click it to
+reset the key. Deere and the full Tango deck also have a crown. Shade does
+not.
+
+By default, Mixxx chooses a compatible key rather than the same key. The
+track stays major or minor. If you want the same key, enable
+:guilabel:`Exact key` in :menuselection:`Preferences --> Decks`. Key sync,
+Match, and auto-harmonize then use that exact key.
+
+:guilabel:`Auto-harmonize`, also in the :guilabel:`Decks` preferences, is off
+by default. When it is on, Mixxx pitches a track to the key leader when Auto
+DJ loads it, or when you load it onto a main deck. If no deck is the key
+leader, the track matches the other main deck. A deck that already has key
+sync on is still matched when a track is loaded, even if Auto-harmonize is
+off. If you load a track yourself onto the key leader, that leader keeps its
+key.
+
+When Auto DJ loads the next track onto the key leader, the other deck with
+key sync on becomes the leader and keeps its key. The new track is pitched
+to match, so the track that is already playing does not change key.
 
 .. _djing-recording-your-mix:
 
@@ -405,6 +451,8 @@ Auto DJ automatically loads tracks in the decks and mixes them.
 Tracks can be manually added to the Auto DJ playlist, or automatically from assigned source crates or from the entire library.
 
 Auto DJ does not take into account the volume of each track, nor the frequency content, nor the rhythms, so it's not intended to be a replacement for a human DJ. However, it is good enough to give a human DJ a break without a major disruption to the mix.
+
+When :guilabel:`Auto-harmonize` is enabled in the :guilabel:`Decks` preferences, or the deck already has key sync on, Auto DJ adjusts the pitch of a newly loaded track so that its key matches the key leader. If there is no key leader, the new track matches the other main deck. The original key stored in the file is not changed. If Auto DJ loads the new track onto the current key leader, the other deck with key sync on becomes the leader and keeps its key. See :ref:`harmonic-mixing`.
 
 For mixing, Auto DJ takes control of the :ref:`crossfader <interface-crossfader>`.
 Auto DJ requires at least one deck to be assigned to the left and right side of the crossfader. This can be done with the deck orientation switches next to the crossfader. If a deck's orientation is centered, the crossfader can't affect it. Note that in the official Tango skin, these switches are in the decks' transport controls row, and in Shade skin they don't exist because decks are statically assigned to the left and right side (bus).
