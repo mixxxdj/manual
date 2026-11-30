@@ -4258,6 +4258,15 @@ Controls
    :range: binary
 
 
+.. mixxx:control:: [EffectRack1_EffectUnitN],controller_input_active
+
+   Whether this EffectUnit is currently controlled by a controller mapping. Skins can use it to highlight the EffectUnit. This should not be manipulated by skins; it should only be changed by controller mappings.
+
+   :range: binary
+
+   .. versionadded:: 2.4.0
+
+
 .. mixxx:control:: [EffectRack1_EffectUnitN],enabled
                    [EqualizerRack1_[ChannelI]],enabled
                    [QuickEffectRack1_[ChannelI]],enabled
