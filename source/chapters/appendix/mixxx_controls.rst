@@ -3109,7 +3109,7 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
                    [PreviewDeckN],match_key
                    [SamplerN],match_key
 
-   Matches the musical key once. This does not turn on :mixxx:coref:`sync_key <[ChannelN],sync_key>` and does not make this deck the key leader. Both decks need a detected key.
+   Matches the musical key once. This does not turn on :mixxx:coref:`sync_key <[ChannelN],sync_key>`. Both decks need a detected key.
 
    :range: binary
    :feedback: Key display
