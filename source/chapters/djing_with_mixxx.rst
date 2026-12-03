@@ -226,13 +226,21 @@ mixshare archive`_.
 
 .. _the mixshare archive: https://web.archive.org/web/20161123191234/http://www.mixshare.com/wiki/doku.php?id=harmonic_mixing
 
-Mixxx has two features to help you with harmonic mixing. The first is a
-:term:`key lock`. When it is active changing the speed of a track won't affect
+Mixxx has three features to help you with harmonic mixing. The first is a
+:term:`key lock`. When it is active, changing the speed of a track won't affect
 the key. To enable :term:`key lock`, click the :guilabel:`key lock` button in
 the :ref:`interface-button-grid`. The second is that Mixxx can automatically
 detect the key of a track and will display it in the library and the decks. The
 notation which is used to display a key can be changed in :ref:`Key Detection
-Preferences <configuration-key-detection>`.
+Preferences <configuration-key-detection>`. The third is
+:term:`key sync<key sync>`.
+
+Tap the key button to match this deck to the other deck's key once. Key sync
+ends off. Hold the button to leave key sync on. You'll know key sync is on
+because the button stays lit. Both decks need a detected key. Click the button
+again to turn key sync off. That does not change the deck's key. Right-click
+the button to reset the key to the original track key. The original key stored
+in the file is not changed.
 
 .. _djing-recording-your-mix:
 
