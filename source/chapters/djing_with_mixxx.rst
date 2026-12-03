@@ -289,6 +289,10 @@ Key sync is separate from key lock. Key lock keeps the pitch steady when you
 change the speed. Key sync changes the pitch so the track matches another
 deck's key. The original key stored in the file is not changed.
 
+A deck with key sync on that is not the leader stays on the leader's key. Its
+speed slider and key lock button do not move that key. The leader's speed and
+key lock still change the leader's key, and the other key-synced decks follow.
+
 .. _djing-recording-your-mix:
 
 Recording Your Mix

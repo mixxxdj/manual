@@ -1980,12 +1980,17 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
                    [PreviewDeckN],keylock
                    [SamplerN],keylock
 
-   Enable key-lock for the specified deck (rate changes only affect tempo, not key)
+   Enable key-lock for the specified deck (rate changes only affect tempo, not key).
+
+   A deck with key sync on that is not the key leader stays on the leader's key
+   when key lock is turned on or off. The key leader still uses key lock.
 
    :range: binary
    :feedback: key-lock button activates
 
    .. versionadded:: 1.9.0
+   .. versionchanged:: 2.7.0
+      A latched key follower ignores key lock and stays on the leader's key.
 
 
 .. mixxx:control:: [ChannelN],LoadSelectedTrack
@@ -2490,6 +2495,9 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
    :menuselection:`Options --> Preferences --> Decks --> Reset On Track Load` and when
    "Keylock mode" is "Current key".
 
+   A deck with key sync on that is not the key leader keeps the leader's key, so
+   the rate slider does not change this value.
+
    .. note:: Do not map this to knobs or sliders on controllers; map :mixxx:coref:`pitch_adjust <[ChannelN],pitch_adjust>` instead.
 
    This is a :ref:`ControlPotMeter control <appendix-mixxxcontrols-controlpotmeter>`.
@@ -2498,6 +2506,8 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
    :feedback: Key display
 
    .. versionadded:: 2.0.0
+   .. versionchanged:: 2.7.0
+      A latched key follower keeps the leader's key when the rate slider moves.
 
 
 .. mixxx:control:: [ChannelN],pitch_up
@@ -3129,7 +3139,9 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
    when no other deck has key sync on. Hold to turn key sync on. The first deck
    to turn it on becomes the key leader and keeps its own key. If another deck
    is already the leader, this deck matches that leader. Turning key sync off
-   removes the crown and does not change this deck's key.
+   removes the crown and does not change this deck's key. A deck that is not
+   the key leader stays on the leader's key when its rate slider or key lock
+   changes.
 
    :range: binary
    :feedback: Key button stays lit while key sync is on.
@@ -3139,6 +3151,8 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
       Key sync can stay on. The first deck to turn it on becomes the key leader.
       A one-shot match that does not turn key sync on is
       :mixxx:coref:`match_key <[ChannelN],match_key>`.
+      A deck that is not the key leader stays on the leader's key when its rate
+      slider or key lock changes.
 
 
 .. mixxx:control:: [ChannelN],sync_key_leader
