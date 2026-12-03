@@ -160,8 +160,8 @@ Glossary of Terms
      :term:`sync` with other decks that are in sync lock mode.
 
    key sync
-     Key sync stays on after you hold the key button. A tap matches the
-     :term:`key` once and leaves key sync off.
+     Key sync mode persistently adjusts a track's :term:`key` in order to stay
+     in a harmonic key with other decks that are in key sync mode.
 
    rate
      The speed at which a track is played back, usually expressed in terms of a

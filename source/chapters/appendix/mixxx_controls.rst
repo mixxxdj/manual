@@ -2796,11 +2796,15 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
                    [PreviewDeckN],reset_key
                    [SamplerN],reset_key
 
-   Resets the key to the original track key.
+   Resets the key to the original track key. If this deck is the key leader,
+   key sync stays on and the other synced decks follow. Otherwise, key sync
+   turns off.
 
    :range: binary
 
    .. versionadded:: 2.0.0
+   .. versionchanged:: 2.7.0
+      The key leader keeps key sync. Any other deck turns key sync off.
 
 
 .. mixxx:control:: [ChannelN],reverse
@@ -3103,19 +3107,54 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
       2     Deck is sync leader
       ===== =============================
 
+.. mixxx:control:: [ChannelN],match_key
+                   [PreviewDeckN],match_key
+                   [SamplerN],match_key
+
+   Matches the musical key once. This does not turn on
+   :mixxx:coref:`sync_key <[ChannelN],sync_key>` and does not take the key
+   leader crown. Both decks need a detected key.
+
+   :range: binary
+   :feedback: Key display
+
+   .. versionadded:: 2.7.0
+
+
 .. mixxx:control:: [ChannelN],sync_key
                    [PreviewDeckN],sync_key
                    [SamplerN],sync_key
 
-   Tap to match this deck to the other deck's key. Key sync ends off. Hold to
-   leave key sync on. Both decks need a detected key.
+   Tap to match this deck to the other deck's key once and leave key sync off,
+   when no other deck has key sync on. Hold to turn key sync on. The first deck
+   to turn it on becomes the key leader and keeps its own key. If another deck
+   is already the leader, this deck matches that leader. Turning key sync off
+   removes the crown and does not change this deck's key.
 
    :range: binary
    :feedback: Key button stays lit while key sync is on.
 
    .. versionadded:: 2.0.0
    .. versionchanged:: 2.7.0
-      A tap matches once and leaves key sync off. A hold leaves key sync on.
+      Key sync can stay on. The first deck to turn it on becomes the key leader.
+      A one-shot match that does not turn key sync on is
+      :mixxx:coref:`match_key <[ChannelN],match_key>`.
+
+
+.. mixxx:control:: [ChannelN],sync_key_leader
+                   [PreviewDeckN],sync_key_leader
+                   [SamplerN],sync_key_leader
+
+   Sets this deck as the key leader. This also turns key sync on and does not
+   change this deck's key. Only one deck can be the key leader. Other decks
+   with key sync on match this key. Turning the crown off leaves key sync on.
+   If another deck has key sync on, that deck becomes the leader and keeps its
+   key, and this deck matches it.
+
+   :range: binary
+   :feedback: Crown lit on the key leader.
+
+   .. versionadded:: 2.7.0
 
 
 .. mixxx:control:: [ChannelN],track_color

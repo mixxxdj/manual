@@ -226,21 +226,68 @@ mixshare archive`_.
 
 .. _the mixshare archive: https://web.archive.org/web/20161123191234/http://www.mixshare.com/wiki/doku.php?id=harmonic_mixing
 
-Mixxx has three features to help you with harmonic mixing. The first is a
+Mixxx has four features to help you with harmonic mixing. The first is a
 :term:`key lock`. When it is active, changing the speed of a track won't affect
 the key. To enable :term:`key lock`, click the :guilabel:`key lock` button in
 the :ref:`interface-button-grid`. The second is that Mixxx can automatically
 detect the key of a track and will display it in the library and the decks. The
 notation which is used to display a key can be changed in :ref:`Key Detection
-Preferences <configuration-key-detection>`. The third is
-:term:`key sync<key sync>`.
+Preferences <configuration-key-detection>`. The third is that Mixxx can
+harmonize a track's key with another track once. Finally, Mixxx can keep a
+track in a harmonic key with :term:`key sync<key sync>`.
 
-Tap the key button to match this deck to the other deck's key once. Key sync
-ends off. Hold the button to leave key sync on. You'll know key sync is on
-because the button stays lit. Both decks need a detected key. Click the button
-again to turn key sync off. That does not change the deck's key. Right-click
-the button to reset the key to the original track key. The original key stored
-in the file is not changed.
+To match a key once, left-click the :guilabel:`Match` button. Both decks need a
+detected key. This does not turn key sync on. Right-click :guilabel:`Match` to
+reset the key to the original track key. If that deck is the key leader, key
+sync stays on and the other synced decks follow. If it is not the leader, key
+sync turns off. The original key stored in the file is not changed.
+
+To keep a deck in a harmonic key, click and hold the :guilabel:`Sync` button
+next to :guilabel:`Match`. The first deck to turn on key sync becomes the key
+leader and keeps its own key. A crown shows the leader, and only one deck can
+have it. You'll know key sync is on because the Sync button stays lit. Another
+deck with key sync on matches the leader. Changing the pitch of the leader
+changes the key of the other decks that have key sync on. Turning key sync off
+removes the crown, but it does not change that deck's key.
+
+Click the crown to make that deck the key leader. Key sync turns on, and the
+deck keeps its key. Clicking the crown while it is already lit leaves it on.
+Turning the crown off leaves key sync on. If another deck has key sync on, that
+deck becomes the leader and keeps its key, and this deck matches it.
+
+A short tap of :guilabel:`Sync` matches once and leaves key sync off, as long as
+no other deck has key sync on. On LateNight, while key sync is already on,
+right-clicking :guilabel:`Sync` does nothing. While it is off, hold the right
+button the same way as a left-click.
+
+If a new track is loaded onto a key-synced deck that is not the leader, the new
+track is harmonized with the key leader. If there is no key leader, it matches
+the other main deck. Loading a track onto the key leader does not change that
+leader's key. Auto DJ uses the same match. See :ref:`djing-auto-dj`.
+
+When the key leader stops, or is silenced on the main mix, Mixxx picks the next
+key leader from the decks that have key sync on. One deck that is playing and
+audible gets the crown. If several are still playing and audible, the current
+leader keeps the crown while it is one of them. If the leader is silenced and
+it is the only key-synced deck still playing, it keeps the crown. If none are
+audible, a deck that is still playing is preferred. If none are playing, a
+stopped deck that still has key sync on gets the crown. The deck that receives
+the crown keeps its key, and the other key-synced decks match it. A deck with
+key sync off is never chosen.
+
+On Deere, Tango, and Shade, one key button is used for sync. Hold it the same
+way as :guilabel:`Sync`, and right-click it to reset the key. Deere and the
+full Tango deck also have a crown. Tango's mini decks and Shade do not.
+
+By default, Mixxx chooses a compatible key rather than the same key. The track
+stays major or minor. To match the same key, enable :guilabel:`Exact key` in
+:menuselection:`Preferences --> Decks`. Key sync and Match then use that exact
+key. Decks that already match a key stay where they are until the next Sync,
+Match, load, or change of the leader's key.
+
+Key sync is separate from key lock. Key lock keeps the pitch steady when you
+change the speed. Key sync changes the pitch so the track matches another
+deck's key. The original key stored in the file is not changed.
 
 .. _djing-recording-your-mix:
 
@@ -413,6 +460,13 @@ Auto DJ automatically loads tracks in the decks and mixes them.
 Tracks can be manually added to the Auto DJ playlist, or automatically from assigned source crates or from the entire library.
 
 Auto DJ does not take into account the volume of each track, nor the frequency content, nor the rhythms, so it's not intended to be a replacement for a human DJ. However, it is good enough to give a human DJ a break without a major disruption to the mix.
+
+When :term:`key sync<key sync>` is enabled on a deck, the pitch of a newly
+loaded track matches the key leader. If there is no key leader, the new track
+matches the other main deck. The original key stored in the file is not
+changed. If Auto DJ loads the new track onto the current key leader, the other
+deck with key sync on becomes the leader and keeps its key. See
+:ref:`harmonic-mixing`.
 
 For mixing, Auto DJ takes control of the :ref:`crossfader <interface-crossfader>`.
 Auto DJ requires at least one deck to be assigned to the left and right side of the crossfader. This can be done with the deck orientation switches next to the crossfader. If a deck's orientation is centered, the crossfader can't affect it. Note that in the official Tango skin, these switches are in the decks' transport controls row, and in Shade skin they don't exist because decks are statically assigned to the left and right side (bus).
