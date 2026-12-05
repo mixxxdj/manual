@@ -488,3 +488,15 @@ linkcheck_user_agent = (
 
 # Don't verify TLS
 tls_verify = False
+
+
+def setup(app):
+    # The default values above are replaced with the values passed via -D
+    # make sure that the html_baseurl is updeated with the given language.
+    def set_html_baseurl(app, config):
+        if "html_baseurl" not in config.overrides:
+            config.html_baseurl = (
+                f"https://manual.mixxx.org/latest/{config.language}/"
+            )
+
+    app.connect("config-inited", set_html_baseurl)
