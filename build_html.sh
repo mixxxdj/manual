@@ -12,7 +12,14 @@ NUM_LANGUAGES="$(printf '%s' "$LANGUAGES" | wc -w)"
 # Write _redirects file
 mkdir -p build/html
 printf '/           /latest/              302\n' > build/html/_redirects
-printf '/latest/*   /%s/:splat            200\n' "$LATEST_VERSION" >> build/html/_redirects
+
+for lang in $LANGUAGES
+do
+    printf '/latest/%s     /latest/%s/           301\n' "$lang" "$lang" >> build/html/_redirects
+    printf '/latest/%s/*   /%s/%s/:splat         200\n' "$lang" "$LATEST_VERSION" "$lang" >> build/html/_redirects
+done
+
+printf '/%s/*       /latest/:splat        302!\n' "$LATEST_VERSION" >> build/html/_redirects
 
 i=1
 for lang in $LANGUAGES
