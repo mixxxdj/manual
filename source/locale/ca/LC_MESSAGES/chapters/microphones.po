@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Daniel Schürmann <daschuer@mixxx.org>, 2022
+# David GJ, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Mixxx 2.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-25 07:47+0200\n"
+"POT-Creation-Date: 2026-11-29 13:51+0100\n"
 "PO-Revision-Date: 2022-09-05 05:58+0000\n"
-"Last-Translator: Daniel Schürmann <daschuer@mixxx.org>, 2022\n"
+"Last-Translator: David GJ, 2026\n"
 "Language-Team: Catalan (https://app.transifex.com/mixxx-dj-software/teams/7734/ca/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,155 +24,155 @@ msgstr ""
 
 #: ../../shortcuts.rstext:4
 msgid "Library - Icon AutoDJ"
-msgstr ""
+msgstr "Biblioteca - Icona AutoDJ"
 
 #: ../../shortcuts.rstext:10
 msgid "Library - Icon Banshee"
-msgstr ""
+msgstr "Biblioteca - Icona Banshee"
 
 #: ../../shortcuts.rstext:16
 msgid "Library - Icon Recordbox"
-msgstr ""
+msgstr "Biblioteca - Icona Recordbox"
 
 #: ../../shortcuts.rstext:22
 msgid "Library - Icon Browse"
-msgstr ""
+msgstr "Biblioteca - Icona Explorar"
 
 #: ../../shortcuts.rstext:28
 msgid "Library - Icon  Crates"
-msgstr ""
+msgstr "Biblioteca - Icona Crates"
 
 #: ../../shortcuts.rstext:34
 msgid "Library - Icon Drag and Drop"
-msgstr ""
+msgstr "Biblioteca - Icona Arroseguar i Deixar"
 
 #: ../../shortcuts.rstext:40
 msgid "Library - Icon History current session"
-msgstr ""
+msgstr "Biblioteca - Icona Caixes"
 
 #: ../../shortcuts.rstext:46
 msgid "Library - Icon History"
-msgstr ""
+msgstr "Biblioteca - Icona Historial"
 
 #: ../../shortcuts.rstext:52
 msgid "Library - Icon iTunes"
-msgstr ""
+msgstr "Biblioteca - Icona iTunes"
 
 #: ../../shortcuts.rstext:58
 msgid "Library - Icon Library"
-msgstr ""
+msgstr "Biblioteca - Icona Biblioteca"
 
 #: ../../shortcuts.rstext:64
 msgid "Library - Icon Locked"
-msgstr ""
+msgstr "Biblioteca - Icona Bloquejat"
 
 #: ../../shortcuts.rstext:70
 msgid "Library - Icon Missing Tracks"
-msgstr ""
+msgstr "Biblioteca - Icona Pistes Perdudes"
 
 #: ../../shortcuts.rstext:76
 msgid "Library - Icon Playlist"
-msgstr ""
+msgstr "Biblioteca - Icona Llista de Reproducció"
 
 #: ../../shortcuts.rstext:82
 msgid "Library - Icon Analyze"
-msgstr ""
+msgstr "Biblioteca - Icona Analitzar"
 
 #: ../../shortcuts.rstext:88
 msgid "Library - Icon Recordings"
-msgstr ""
+msgstr "Biblioteca - Icona Gravacions"
 
 #: ../../shortcuts.rstext:94
 msgid "Library - Icon Rhythmbox"
-msgstr ""
+msgstr "Biblioteca - Icona Rhythmbox"
 
 #: ../../shortcuts.rstext:100
 msgid "Library - Icon Serato"
-msgstr ""
+msgstr "Biblioteca - Icona Serato"
 
 #: ../../shortcuts.rstext:106
 msgid "Library - Icon Traktor"
-msgstr ""
+msgstr "Biblioteca - Icona Traktor"
 
 #: ../../shortcuts.rstext:112
 msgid "Library - Preview Pause"
-msgstr ""
+msgstr "Biblioteca - Icona Pausa de Pre-Escolta"
 
 #: ../../shortcuts.rstext:118
 msgid "Library - Preview Play"
-msgstr ""
+msgstr "Biblioteca - Icona Reproducció de Pre-Escolta"
 
 #: ../../shortcuts.rstext:124
 msgid "Library - BPM Locked"
-msgstr ""
+msgstr "Biblioteca - Icona de bloqueig de BPM"
 
 #: ../../shortcuts.rstext:130
 msgid "Library - BPM Unlocked"
-msgstr ""
+msgstr "Biblioteca - Icona de Desbloqueig de BPM"
 
 #: ../../shortcuts.rstext:139
 msgid "Preferences - Icon BPM Detection"
-msgstr ""
+msgstr "Preferències - Icona de detecció de BPM"
 
 #: ../../shortcuts.rstext:145
 msgid "Preferences - Icon Live Broadcasting"
-msgstr ""
+msgstr "Preferències - Icona de Retransmissió en Directe"
 
 #: ../../shortcuts.rstext:151
 msgid "Preferences - Icon Controllers"
-msgstr ""
+msgstr "Preferències - Icona de Controlador"
 
 #: ../../shortcuts.rstext:157
 msgid "Preferences - Icon Crossfader"
-msgstr ""
+msgstr "Preferències - Icona de Crossfader"
 
 #: ../../shortcuts.rstext:163
 msgid "Preferences - Icon Effects"
-msgstr ""
+msgstr "Preferències - Icona de efectes"
 
 #: ../../shortcuts.rstext:169
 msgid "Preferences - Icon Equalizers"
-msgstr ""
+msgstr "Preferències - Icona de equalitzador"
 
 #: ../../shortcuts.rstext:175
 msgid "Preferences - Icon Interface"
-msgstr ""
+msgstr "Preferències - Icona de Interficie"
 
 #: ../../shortcuts.rstext:181
 msgid "Preferences - Icon Key Detection"
-msgstr ""
+msgstr "Preferències - Icona de Detecció de Tonalitat"
 
 #: ../../shortcuts.rstext:187
 msgid "Preferences - Icon Library"
-msgstr ""
+msgstr "Preferències - Icona de Biblioteca d'Icones."
 
 #: ../../shortcuts.rstext:193
 msgid "Preferences - Icon MIDI Controllers"
-msgstr ""
+msgstr "Preferències - Icona de Controlador MIDI"
 
 #: ../../shortcuts.rstext:199
 msgid "Preferences - Icon Modplug Decoder"
-msgstr ""
+msgstr "Preferències - Icona del descodificador ModPlug"
 
 #: ../../shortcuts.rstext:205
 msgid "Preferences - Icon Recording"
-msgstr ""
+msgstr "Preferències - Icona de Gravació"
 
 #: ../../shortcuts.rstext:211
 msgid "Preferences - Icon ReplayGain"
-msgstr ""
+msgstr "Preferències - Icona de ReplayGain"
 
 #: ../../shortcuts.rstext:217
 msgid "Preferences - Icon Sampler"
-msgstr ""
+msgstr "Preferències - Icona de Reproductor de Mostres"
 
 #: ../../shortcuts.rstext:223
 msgid "Preferences - Icon Sound Hardware"
-msgstr ""
+msgstr "Preferències - Icona de Maquinari de So"
 
 #: ../../shortcuts.rstext:229
 msgid "Preferences - Icon Vinyl Control"
-msgstr ""
+msgstr "Preferències - Icona de Control amb Vinil"
 
 #: ../../shortcuts.rstext:238
 msgid "Vinyl Control - Receives good signal"
@@ -256,6 +257,13 @@ msgid ""
 "Mixxx cannot be heard in this headphone jack. Also, they can be difficult to"
 " configure at the same time as a different audio interface for music output."
 msgstr ""
+"No es recomana utilitzar micròfons USB. Aquests dispositius incorporen la "
+"seva pròpia interfície d'àudio i només es poden fer servir amb monitoratge "
+"per software. Alguns micròfons USB disposen d'una sortida d'auriculars per "
+"al monitoratge directe, però la música reproduïda per Mixxx no es pot "
+"escoltar a través d'aquesta sortida. A més, poden ser difícils de configurar"
+" conjuntament amb una altra interfície d'àudio utilitzada per a la sortida "
+"musical."
 
 #: ../../chapters/microphones.rst:27
 msgid ""
@@ -280,6 +288,9 @@ msgid ""
 "more time to send the audio back out the audio interface. This time is "
 "referred to as \"latency\"."
 msgstr ""
+"El monitoratge per software es pot utilitzar amb el micròfon integrat d'un ordinador portàtil o amb uns auriculars amb micròfon connectats a la interfície d'àudio integrada de l'ordinador. Tanmateix, hi ha un retard entre el moment en què emets un so al micròfon i el moment en què el sents a la sortida principal :term:`main output`.\n"
+"\n"
+"A causa de la naturalesa de l'àudio digital, cal un cert temps perquè l'entrada de la interfície d'àudio estigui disponible perquè Mixxx la pugui processar, un altre temps perquè Mixxx processi l'àudio, i encara més temps per tornar a enviar l'àudio a través de la interfície d'àudio. Aquest interval de temps s'anomena \"latència\"."
 
 #: ../../chapters/microphones.rst:53
 msgid ""
@@ -290,6 +301,13 @@ msgid ""
 " you are using the microphone for spoken announcements, vocals, or playing a"
 " musical instrument."
 msgstr ""
+"Mixxx es pot configurar perquè funcioni amb una latència baixa escollint una"
+" mida més petita de la memòria intermèdia d'àudio :ref:`preferences-audio-"
+"buffer`, però no hi ha cap manera d'eliminar completament la latència. Tot i"
+" que la latència es mesura en mil·lisegons, fins i tot uns quants "
+"mil·lisegons poden resultar desorientadors i molestos quan s'escolten, tant "
+"si utilitzes el micròfon per fer anuncis parlats, cantar o tocar un "
+"instrument musical."
 
 #: ../../chapters/microphones.rst:60
 msgid "To use software monitoring:"
@@ -376,7 +394,7 @@ msgstr ""
 
 #: ../../chapters/microphones.rst:125
 msgid "To configure Mixxx with a loopback input:"
-msgstr ""
+msgstr "Per configurar Mixxx amb una entrada de retorn:"
 
 #: ../../chapters/microphones.rst:128 ../../chapters/microphones.rst:221
 #: ../../chapters/microphones.rst:360
@@ -400,12 +418,17 @@ msgid ""
 "Adjust the microphone volume with the input gain knob on your audio "
 "interface."
 msgstr ""
+"Ajusta el volum del micròfon amb el potenciòmetre de guany d'entrada de la "
+"interfície d'àudio."
 
 #: ../../chapters/microphones.rst:138
 msgid ""
 "The microphone controls in Mixxx will not affect your microphones because "
 "they are mixed by the audio interface and not sent directly to Mixxx."
 msgstr ""
+"Els controls de micròfon de Mixxx no tindran cap efecte sobre els micròfons,"
+" perquè el senyal es mescla a la interfície d'àudio i no s'envia directament"
+" a Mixxx."
 
 #: ../../chapters/microphones.rst:144
 msgid "Latency Compensation"
@@ -420,6 +443,9 @@ msgid ""
 ":ref:`microphones-loopback-input`, the microphone inputs will be out of time"
 " relative to the music in your recorded and broadcasted mixes."
 msgstr ""
+"Quan s'utilitza el monitoratge directe de micròfons :ref:`microphones-direct-monitoring`, sentiràs el micròfon barrejat amb la música de Mixxx sense cap latència perceptible. Tanmateix, Mixxx continua necessitant temps per rebre el senyal del micròfon i processar-lo.\n"
+"\n"
+"Si no es compensa aquesta latència o no s'utilitza una entrada de retorn de micròfons :ref:`microphones-loopback-input`, les entrades del micròfon quedaran desfasades respecte de la música a les mescles enregistrades i emeses."
 
 #: ../../chapters/microphones.rst:162
 msgid ""
@@ -432,7 +458,7 @@ msgstr ""
 
 #: ../../chapters/microphones.rst:171
 msgid "Measuring Round Trip Latency"
-msgstr ""
+msgstr "Mesura de la latència d'anada i tornada"
 
 #: ../../chapters/microphones.rst:172
 msgid ""
@@ -469,7 +495,7 @@ msgstr ""
 #: ../../chapters/microphones.rst:190
 msgid ""
 "**macOS**: `Audacity "
-"<https://support.audacityteam.org/troubleshooting/solving-recording-"
+"<https://support.audacityteam.org/au3/troubleshooting/solving-recording-"
 "problems/latency-compensation>`_"
 msgstr ""
 
@@ -776,8 +802,8 @@ msgstr ""
 
 #: ../../chapters/microphones.rst:432
 msgid ""
-":guilabel:`Off`: When you speak through the microphone, the music  volume "
-"does not reduce."
+":guilabel:`Duck`/:guilabel:`Off`: When you speak through the microphone, the"
+" music  volume does not reduce."
 msgstr ""
 
 #: ../../chapters/microphones.rst:433

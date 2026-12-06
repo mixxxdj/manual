@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mixxx 2.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-25 07:47+0200\n"
+"POT-Creation-Date: 2026-11-29 13:51+0100\n"
 "PO-Revision-Date: 2022-09-05 05:58+0000\n"
 "Last-Translator: Daniel Schürmann <daschuer@mixxx.org>, 2022\n"
 "Language-Team: Finnish (https://app.transifex.com/mixxx-dj-software/teams/7734/fi/)\n"
@@ -604,6 +604,20 @@ msgid ""
 ":term:`Ogg Vorbis` and run your own directory server."
 msgstr ""
 
+#: ../../glossary.rst:542
+msgid "JACK"
+msgstr ""
+
+#: ../../glossary.rst:543
+msgid "JACK Audio Connection Kit"
+msgstr ""
+
+#: ../../glossary.rst:545
+msgid ""
+"JACK is a professional sound serve API that provides real-time, low-latency "
+"connections for both audio and MIDI data between applications."
+msgstr ""
+
 #: ../../glossary.rst:305
 msgid "kbps"
 msgstr ""
@@ -711,6 +725,20 @@ msgstr ""
 msgid ""
 "Used when describing audio compression algorithms, a lossy algorithm is one "
 "which results in a loss in audio quality when used."
+msgstr ""
+
+#: ../../glossary.rst:528
+msgid "LV2"
+msgstr ""
+
+#: ../../glossary.rst:529
+msgid "LADSPA Version 2"
+msgstr ""
+
+#: ../../glossary.rst:531
+msgid ""
+"LV2 is a replacement for the older :term:`LADSPA` :term:`API` for creating "
+"music plugins for handling audio filters and effects."
 msgstr ""
 
 #: ../../glossary.rst:500
@@ -1071,15 +1099,15 @@ msgid ""
 "URL is `<https://mixxx.org>`_ ."
 msgstr ""
 
-#: ../../glossary.rst:528
+#: ../../glossary.rst:533
 msgid "USB"
 msgstr ""
 
-#: ../../glossary.rst:529
+#: ../../glossary.rst:534
 msgid "Universal Serial Bus"
 msgstr ""
 
-#: ../../glossary.rst:531
+#: ../../glossary.rst:536
 msgid ""
 "USB is an industry standard for cables, connectors and protocols and used "
 "for lots of consumer hardware. If an :term:`audio interface` is \"USB class "

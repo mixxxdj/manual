@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mixxx 2.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-25 01:36+0100\n"
+"POT-Creation-Date: 2026-11-29 13:51+0100\n"
 "PO-Revision-Date: 2022-09-05 05:59+0000\n"
 "Last-Translator: Daniel Schürmann <daschuer@mixxx.org>, 2025\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/mixxx-dj-software/teams/7734/pt_BR/)\n"
@@ -27,8 +27,8 @@ msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:4
 msgid ""
-"This is one of the cheapest Hercules DJ controller from Hercules leisure DJ "
-"controllers brand. There are actually many versions of it:"
+"This is one of the cheapest Hercules DJ controllers from Hercules' leisure "
+"DJ controllers brand. There are actually many versions of it:"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:7
@@ -49,8 +49,8 @@ msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:12
 msgid ""
-"This controller have built-in soundcard with mixer output (3.5mm jack) and "
-"headphones output (6.35mm jack)."
+"This controller has a built-in soundcard with a mixer output (3.5mm jack) "
+"and a headphones output (6.35mm jack)."
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:15
@@ -61,7 +61,7 @@ msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:19
 msgid ""
-"`Manufacturer’s product page "
+"`Manufacturer's product page "
 "<https://support.hercules.com/en/product/djcontrolair-en/>`__"
 msgstr ""
 
@@ -103,7 +103,7 @@ msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:43
 msgid ""
-"We assume from the annotated picture above that each decks have same "
+"We assume from the annotated picture above that each deck has the same "
 "controls."
 msgstr ""
 
@@ -112,7 +112,7 @@ msgid "Jogs / Jogs Wheels (1)"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:48
-msgid "Pressing Jogs enable the scratch mode."
+msgid "Pressing Jogs enables the scratch mode."
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:51
@@ -234,7 +234,8 @@ msgid "Load track to Deck (9)"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:77
-msgid "This button load track to the selected deck (A => Deck 1, B => Deck 2)"
+msgid ""
+"This button loads a track to the selected deck (A => Deck 1, B => Deck 2)"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:80
@@ -242,7 +243,7 @@ msgid "Headphone listen (PFL) (10)"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:82
-msgid "This toggle the Pre Fader Listen for the selected Deck(s)"
+msgid "This toggles the Pre Fader Listen for the selected Deck(s)"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:85
@@ -269,7 +270,7 @@ msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:103
 msgid ""
-"Synchronize the tempo to the other deck one (One-time beat sync, "
+"Synchronizes the tempo to the other deck's tempo (One-time beat sync, "
 "tempo/phase)."
 msgstr ""
 
@@ -278,5 +279,5 @@ msgid "Speed Adjustment (17)"
 msgstr ""
 
 #: ../../hardware/controllers/hercules_djcontrol_air.rst:109
-msgid "Adjust speed slower [ - ] or faster [ + ] in Coarse mode."
+msgid "Adjusts speed slower [ - ] or faster [ + ] in Coarse mode."
 msgstr ""

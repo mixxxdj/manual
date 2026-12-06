@@ -11,16 +11,30 @@ Changelog
 
 .. _v2-5-7:
 
-2.5.7 (unreleased)
-------------------
+`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`__ (unreleased)
+--------------------------------------------------------------------------
 
 Controller Mappings
 ^^^^^^^^^^^^^^^^^^^
 
 
 * Allen & Heath Xone K3: Update midi mappings (backport `#16453 <https://github.com/mixxxdj/mixxx/pull/16453>`__\ ) `#16496 <https://github.com/mixxxdj/mixxx/pull/16496>`__
+* Hercules DJControl Inpulse 500: fix Vinyl button, deck B Shift+Play and beat-align LED `#17082 <https://github.com/mixxxdj/mixxx/pull/17082>`__
+* Numark DJ2GO2 Touch: fix bug with preview deck `#16844 <https://github.com/mixxxdj/mixxx/pull/16844>`__
 * Numark Mixtrack 3: fix settings bool evaluation `#16708 <https://github.com/mixxxdj/mixxx/pull/16708>`__
+* Pioneer DDJ-400: unmap headphones mixing knob `#17121 <https://github.com/mixxxdj/mixxx/pull/17121>`__
+* Pioneer DDJ-SX: fix isuue with 2-deck skins `#17477 <https://github.com/mixxxdj/mixxx/pull/17477>`__
+* Reloop Beatpad: Fix typo in group tags for ShiftBtn `#17455 <https://github.com/mixxxdj/mixxx/pull/17455>`__
 * Vestax VCI-400: fix VU meters, midi.sendShortMsg() `#16180 <https://github.com/mixxxdj/mixxx/pull/16180>`__
+
+Controller Backend
+^^^^^^^^^^^^^^^^^^
+
+
+* Fix brake in reverse playback `#17295 <https://github.com/mixxxdj/mixxx/pull/17295>`__
+* Clear focus on the effect unit being switched away from
+  `#17071 <https://github.com/mixxxdj/mixxx/pull/17071>`__
+  `#17070 <https://github.com/mixxxdj/mixxx/issues/17070>`__
 
 Library
 ^^^^^^^
@@ -41,9 +55,70 @@ Library
 * Fix false-positive missing tracks
   `#16685 <https://github.com/mixxxdj/mixxx/pull/16685>`__
   `#13533 <https://github.com/mixxxdj/mixxx/issues/13533>`__
+* Search: stop re-search when entering the search box `#17471 <https://github.com/mixxxdj/mixxx/pull/17471>`__
 * Rekordbox: detect databases in hidden .PIONEER directory
   `#16895 <https://github.com/mixxxdj/mixxx/pull/16895>`__
   `#16894 <https://github.com/mixxxdj/mixxx/issues/16894>`__
+* Rekordbox: fix empty USB device and first-open crash in the macOS sandbox
+  `#17441 <https://github.com/mixxxdj/mixxx/pull/17441>`__
+  `#13624 <https://github.com/mixxxdj/mixxx/issues/13624>`__
+* Rekordbox: fix shade of red track color `#17576 <https://github.com/mixxxdj/mixxx/pull/17576>`__
+* Rekordbox: fix importing loop cues
+  `#17578 <https://github.com/mixxxdj/mixxx/pull/17578>`__
+  `#16986 <https://github.com/mixxxdj/mixxx/issues/16986>`__
+* Recordbox and Serato: fix empty library when sorting for key
+  `#17484 <https://github.com/mixxxdj/mixxx/pull/17484>`__
+  `#17535 <https://github.com/mixxxdj/mixxx/pull/17535>`__
+* Track table header: throw warning when storing the state fails `#17072 <https://github.com/mixxxdj/mixxx/pull/17072>`__
+* Row colors: fix missing opacity of track colors
+  `#17043 <https://github.com/mixxxdj/mixxx/pull/17043>`__
+  `#17037 <https://github.com/mixxxdj/mixxx/issues/17037>`__
+  `#17251 <https://github.com/mixxxdj/mixxx/pull/17251>`__
+* Row colors: fix missing library feedback when resetting the color of tracks
+  `#17170 <https://github.com/mixxxdj/mixxx/pull/17170>`__
+  `#10241 <https://github.com/mixxxdj/mixxx/issues/10241>`__
+  `#12758 <https://github.com/mixxxdj/mixxx/issues/12758>`__
+* Tracks view: enforce selection on cursor move with just one row and no selection `#17273 <https://github.com/mixxxdj/mixxx/pull/17273>`__
+* Skip beat grid creation when importing a BPM without a valid sample rate
+  `#17282 <https://github.com/mixxxdj/mixxx/pull/17282>`__
+  `16846 <https://github.com/mixxxdj/mixxx/issues/16846>`__
+* Track menu > Crates: Enter toggles checkbox `#17320 <https://github.com/mixxxdj/mixxx/pull/17320>`__
+* Track header menu: fix Enter keypress behavior `#17324 <https://github.com/mixxxdj/mixxx/pull/17324>`__
+* Fix hiding tracks when removing a music directory
+  `#17457 <https://github.com/mixxxdj/mixxx/pull/17457>`__
+  `#14790 <https://github.com/mixxxdj/mixxx/issues/14790>`__
+* Don't lose the library directory when relinking it into itself
+  `#17561 <https://github.com/mixxxdj/mixxx/pull/17561>`__
+  `#17560 <https://github.com/mixxxdj/mixxx/issues/17560>`__
+
+Engine
+^^^^^^
+
+
+* EngineBuffer: Reset sample counter after indicator update `#16245 <https://github.com/mixxxdj/mixxx/pull/16245>`__
+* Avoid spurious play control update
+  `#16912 <https://github.com/mixxxdj/mixxx/pull/16912>`__
+  `#16910 <https://github.com/mixxxdj/mixxx/issues/16910>`__
+* Respect ``repeat`` in slip mode when enabled before slip, like looping
+  `#16982 <https://github.com/mixxxdj/mixxx/pull/16982>`__
+* Mixdown headphone and booth outputs in mono mode
+  `#17013 <https://github.com/mixxxdj/mixxx/pull/17013>`__
+  `#16942 <https://github.com/mixxxdj/mixxx/issues/16942>`__
+* Clear Booth buffer if it is not used, to fix audible artefacts after disabling `#17028 <https://github.com/mixxxdj/mixxx/pull/17028>`__
+* Don't reset ``beatloop_size`` to 1/32 when loop doesn't match any of the pre-defined sizes
+  `#16881 <https://github.com/mixxxdj/mixxx/pull/16881>`__
+  `#16880 <https://github.com/mixxxdj/mixxx/issues/16880>`__
+* Fix Hotcue 350 hours before song start, caused by a race condition with quantize control
+  `#16743 <https://github.com/mixxxdj/mixxx/pull/16743>`__
+  `#16320 <https://github.com/mixxxdj/mixxx/issues/16320>`__
+
+Preferences
+^^^^^^^^^^^
+
+
+* Fix warning/violated debug assertion when opening Preferences (backport `#16257 <https://github.com/mixxxdj/mixxx/pull/16257>`__\ ) `#16274 <https://github.com/mixxxdj/mixxx/pull/16274>`__
+* Color Preferences: avoid crash when saving palette after color row drag'n'drop `#17228 <https://github.com/mixxxdj/mixxx/pull/17228>`__
+* DlgPrefWaveform: fix stray colon in OpenGL status `#17409 <https://github.com/mixxxdj/mixxx/pull/17409>`__
 
 Target support
 ^^^^^^^^^^^^^^
@@ -65,9 +140,20 @@ Target support
   `#16368 <https://github.com/mixxxdj/mixxx/pull/16368>`__
 * Flatpak: fix building with Soundtouch, update to 2.4.1
   `#16720 <https://github.com/mixxxdj/mixxx/pull/16720>`__
-* Flatpack: prevent branches to delete each other
+* Flatpak: prevent branches to delete each other
   `#16779 <https://github.com/mixxxdj/mixxx/pull/16779>`__
   `#16810 <https://github.com/mixxxdj/mixxx/pull/16810>`__
+* Flatpak: generate public key from Github secrets.
+  `#17239 <https://github.com/mixxxdj/mixxx/pull/17239>`__
+  `#17257 <https://github.com/mixxxdj/mixxx/pull/17257>`__
+* Ubuntu: fix upload to PPA
+  `#16990 <https://github.com/mixxxdj/mixxx/pull/16990>`__
+  `#16981 <https://github.com/mixxxdj/mixxx/pull/16981>`__
+  `#17107 <https://github.com/mixxxdj/mixxx/pull/17107>`__
+  `#17124 <https://github.com/mixxxdj/mixxx/pull/17124>`__
+* Fix Linux X11 dock integration
+  `#17422 <https://github.com/mixxxdj/mixxx/pull/17422>`__
+  `#16090 <https://github.com/mixxxdj/mixxx/issues/16090>`__
 
 Miscellaneous
 ^^^^^^^^^^^^^
@@ -81,13 +167,11 @@ Miscellaneous
 * macOS: Discover both Effect and MusicEffect AudioUnits in one pass `#16287 <https://github.com/mixxxdj/mixxx/pull/16287>`__
 * Fix killing Analysis worker threads during shutdown, possible data loss. `#16064 <https://github.com/mixxxdj/mixxx/pull/16064>`__
 * MIDI: guard against null script engine in makeInputHandler `#16003 <https://github.com/mixxxdj/mixxx/pull/16003>`__
-* EngineBuffer: Reset sample counter after indicator update `#16245 <https://github.com/mixxxdj/mixxx/pull/16245>`__
-* libfdk_aac: SoundSourceProxyTest.seekBoundaries fix
-  `#16440 <https://github.com/mixxxdj/mixxx/pull/16440>`__
-  `#16440 <https://github.com/mixxxdj/mixxx/issues/14624>`__
 * FFmpeg: fix of gap bug fix
   `#16439 <https://github.com/mixxxdj/mixxx/pull/16439>`__
   `#10464 <https://github.com/mixxxdj/mixxx/issues/10464>`__
+* FFmpeg: fix DEBUG_ASSERT when reading past the end `#17096 <https://github.com/mixxxdj/mixxx/pull/17096>`__
+* FFmpeg: use the default AAC decoder and warn about known seeking issues. `#17218 <https://github.com/mixxxdj/mixxx/pull/17218>`__
 * Fix flaky unittests test
   `#16275 <https://github.com/mixxxdj/mixxx/pull/16275>`__
   `#12554 <https://github.com/mixxxdj/mixxx/issues/12554>`__
@@ -95,32 +179,39 @@ Miscellaneous
   `#16290 <https://github.com/mixxxdj/mixxx/pull/16290>`__
   `#16162 <https://github.com/mixxxdj/mixxx/issues/16162>`__
   `#16693 <https://github.com/mixxxdj/mixxx/pull/16693>`__
-* Fix warning/violated debug assertion when opening Preferences (backport `#16257 <https://github.com/mixxxdj/mixxx/pull/16257>`__\ ) `#16274 <https://github.com/mixxxdj/mixxx/pull/16274>`__
-* Don't reset ``beatloop_size`` to 1/32 when loop doesn't match any of the pre-defined sizes
-  `#16881 <https://github.com/mixxxdj/mixxx/pull/16881>`__
-  `#16880 <https://github.com/mixxxdj/mixxx/issues/16880>`__
-* Fix last played time being wiped on history deletion
-  `#16178 <https://github.com/mixxxdj/mixxx/pull/16178>`__
-  `#14427 <https://github.com/mixxxdj/mixxx/issues/14427>`__
-* Fix Hotcue 350 hours before song start, caused by a race condition with quantize control
-  `#16743 <https://github.com/mixxxdj/mixxx/pull/16743>`__
-  `#16320 <https://github.com/mixxxdj/mixxx/issues/16320>`__
+  `#17003 <https://github.com/mixxxdj/mixxx/pull/17003>`__
+  `#17260 <https://github.com/mixxxdj/mixxx/pull/17260>`__
+  `#17337 <https://github.com/mixxxdj/mixxx/pull/17337>`__
+  `#17496 <https://github.com/mixxxdj/mixxx/pull/17496>`__
+  `#10441 <https://github.com/mixxxdj/mixxx/issues/10441>`__
+* Run all tests `#17058 <https://github.com/mixxxdj/mixxx/pull/17058>`__
 * Skins: Fix tiny battery icons `#16801 <https://github.com/mixxxdj/mixxx/pull/16801>`__
 * Fix broadcasting using libshout-idjc >= 2.4.6, by using the correct usage flag
   `#16816 <https://github.com/mixxxdj/mixxx/pull/16816>`__
   `#16783 <https://github.com/mixxxdj/mixxx/issues/16783>`__
   `#16592 <https://github.com/mixxxdj/mixxx/pull/16592>`__
-* Avoid spurious play control update
-  `#16912 <https://github.com/mixxxdj/mixxx/pull/16912>`__
-  `#16910 <https://github.com/mixxxdj/mixxx/issues/16910>`__
-* Respect ``repeat`` in slip mode when enabled before slip, like looping
-  `#16982 <https://github.com/mixxxdj/mixxx/pull/16982>`__
-* Mixdown headphone and booth outputs in mono mode
-  `#17013 <https://github.com/mixxxdj/mixxx/pull/17013>`__
-  `#16942 <https://github.com/mixxxdj/mixxx/issues/16942>`__
+* Fix SoundSourceProxyTest.openEmptyFile on Qt 6.11.1 `#17116 <https://github.com/mixxxdj/mixxx/pull/17116>`__
+* Speed up CI
+  `#17152 <https://github.com/mixxxdj/mixxx/pull/17152>`__
+  `#17145 <https://github.com/mixxxdj/mixxx/pull/17145>`__
+  `#17147 <https://github.com/mixxxdj/mixxx/pull/17147>`__
+  `#17137 <https://github.com/mixxxdj/mixxx/pull/17137>`__
+  `#17224 <https://github.com/mixxxdj/mixxx/pull/17224>`__
+  `#17259 <https://github.com/mixxxdj/mixxx/pull/17259>`__
+  `#17258 <https://github.com/mixxxdj/mixxx/pull/17258>`__
+  `#17226 <https://github.com/mixxxdj/mixxx/pull/17226>`__
+* Fix warning when parsing macOs music xml `#17084 <https://github.com/mixxxdj/mixxx/pull/17084>`__
+* Vinyl Control: fix reverse decoder for SWITCH_POLARITY timecodes
+  `#17242 <https://github.com/mixxxdj/mixxx/pull/17242>`__
+  `#16259 <https://github.com/mixxxdj/mixxx/issues/16259>`__
+* Vinyl Control: fix vinyl control startup sample rate `#17188 <https://github.com/mixxxdj/mixxx/pull/17188>`__
+* Fix MIDI learning wizard not showing up
+  `#17343 <https://github.com/mixxxdj/mixxx/pull/17343>`__
+  `#17155 <https://github.com/mixxxdj/mixxx/issues/17155>`__
+
 .. _v2-5-6:
 
-`2.5.6 <https://github.com/mixxxdj/mixxx/milestone/53>`___ (2026-03-25)
+`2.5.6 <https://github.com/mixxxdj/mixxx/milestone/53>`__ (2026-03-25)
 --------------------------------------------------------------------------
 
 Library
@@ -228,16 +319,17 @@ Miscellaneous
 * Num deck streamline
   `#14112 <https://github.com/mixxxdj/mixxx/pull/14112>`__
   `#16009 <https://github.com/mixxxdj/mixxx/pull/16009>`__
+
 .. _v2-5-5:
 
-`2.5.5 <https://github.com/mixxxdj/mixxx/milestone/53>`___ (skipped)
+`2.5.5 <https://github.com/mixxxdj/mixxx/milestone/53>`__ (skipped)
 -----------------------------------------------------------------------
 
 Note: Version 2.5.5 has been skipped following an issue in the release workflow.
 
 .. _v2-5-4:
 
-`2.5.4 <https://github.com/mixxxdj/mixxx/milestone/51>`___ (2025-12-14)
+`2.5.4 <https://github.com/mixxxdj/mixxx/milestone/51>`__ (2025-12-14)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -379,9 +471,10 @@ Misc
 * Fix possible crash due to division by zereo in waveform code
   `#15738 <https://github.com/mixxxdj/mixxx/pull/15738>`__
   `#15737 <https://github.com/mixxxdj/mixxx/issues/15737>`__
+
 .. _v2-5-3:
 
-`2.5.3 <https://github.com/mixxxdj/mixxx/milestone/50>`___ (2025-09-02)
+`2.5.3 <https://github.com/mixxxdj/mixxx/milestone/50>`__ (2025-09-02)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -467,9 +560,10 @@ Misc
 * Fix column header text assignment `#14944 <https://github.com/mixxxdj/mixxx/pull/14944>`__
 * Remove runtime assert to not risk crashes `#15000 <https://github.com/mixxxdj/mixxx/pull/15000>`__
 * Tracks: prevent reorder with Alt keys when model (playlist) is locked `#15135 <https://github.com/mixxxdj/mixxx/pull/15135>`__
+
 .. _v2-5-2:
 
-`2.5.2 <https://github.com/mixxxdj/mixxx/milestone/49>`___ (2025-06-13)
+`2.5.2 <https://github.com/mixxxdj/mixxx/milestone/49>`__ (2025-06-13)
 --------------------------------------------------------------------------
 
 Library
@@ -572,9 +666,10 @@ Misc
 * Update cue & play indicators on paused decks when switching cue mode
   `14930 <https://github.com/mixxxdj/mixxx/pull/14930>`__
   `9928 <https://github.com/mixxxdj/mixxx/issues/9928>`__
+
 .. _v2-5-1:
 
-`2.5.1 <https://github.com/mixxxdj/mixxx/milestone/45>`___ (2025-04-27)
+`2.5.1 <https://github.com/mixxxdj/mixxx/milestone/45>`__ (2025-04-27)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -796,9 +891,10 @@ Target support
 * Handle new " / " from taglib 2.0
   `#12854 <https://github.com/mixxxdj/mixxx/pull/12854>`__
   `#12790 <https://github.com/mixxxdj/mixxx/issues/12790>`__
+
 .. _v2-5-0:
 
-`2.5.0 <https://github.com/mixxxdj/mixxx/issues?q=milestone%3A2.5.0>`___ (2024-12-24)
+`2.5.0 <https://github.com/mixxxdj/mixxx/issues?q=milestone%3A2.5.0>`__ (2024-12-24)
 ----------------------------------------------------------------------------------------
 
 Modernized Platform: Update to Qt6
@@ -1190,9 +1286,10 @@ Target support
 * Disable warning in lib/apple code `#13522 <https://github.com/mixxxdj/mixxx/pull/13522>`__
 * GitHub CI: Use retry loop for CPack to work around macOS issue `#13991 <https://github.com/mixxxdj/mixxx/pull/13991>`__
 * Github CI: Enable ``WARNINGS_FATAL`` on macOS, too `#11905 <https://github.com/mixxxdj/mixxx/pull/11905>`__
+
 .. _v2-4-2:
 
-`2.4.2 <https://github.com/mixxxdj/mixxx/milestone/43?closed=1>`___ (2024-11-26)
+`2.4.2 <https://github.com/mixxxdj/mixxx/milestone/43?closed=1>`__ (2024-11-26)
 -----------------------------------------------------------------------------------
 
 Controller Mappings
@@ -1327,9 +1424,10 @@ Fixes
 * Fix waveform EQ High&Mid visualization
   `#13923 <https://github.com/mixxxdj/mixxx/pull/13923>`__
   `#13922 <https://github.com/mixxxdj/mixxx/issues/13922>`__
+
 .. _v2-4-1:
 
-`2.4.1 <https://github.com/mixxxdj/mixxx/milestone/41?closed=1>`___ (2024-05-08)
+`2.4.1 <https://github.com/mixxxdj/mixxx/milestone/41?closed=1>`__ (2024-05-08)
 -----------------------------------------------------------------------------------
 
 Controller Mappings
@@ -1456,9 +1554,10 @@ Miscellaneous
   `#13055 <https://github.com/mixxxdj/mixxx/issues/13055>`__
   `#13073 <https://github.com/mixxxdj/mixxx/pull/13073>`__
 * Fix hid addOutput
+
 .. _v2-4-0:
 
-`2.4.0 <https://github.com/mixxxdj/mixxx/milestone/15?closed=1>`___ (2024-02-16)
+`2.4.0 <https://github.com/mixxxdj/mixxx/milestone/15?closed=1>`__ (2024-02-16)
 -----------------------------------------------------------------------------------
 
 Music Library: Tracks Table & Track Menu
@@ -2284,7 +2383,7 @@ Known issues
 * macOS: Library entries are now sorted using the language depending Unicode Collation Algorithm (UCA).
   `#12517 <https://github.com/mixxxdj/mixxx/issues/12517>`__
 * macOS: Visual glitches with the main EQ sliders
-  `#12517 <https://github.com/mixxxdj/mixxx/issues/12630>`__
+  `#12630 <https://github.com/mixxxdj/mixxx/issues/12630>`__
 * Linux: possible crash when enabling a MIDI controller `#12001 <https://github.com/mixxxdj/mixxx/issues/12001>`__
   Introduce with Qt 5.15.5, fixed in Qt 5.15.17 and Qt 6.6.3
 * Extra Samplers are created during startup, when found in a saved Sampler Bank `#12657 <https://github.com/mixxxdj/mixxx/pull/12657>`__ `#12809 <https://github.com/mixxxdj/mixxx/pull/12809>`__
