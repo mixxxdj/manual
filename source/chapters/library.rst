@@ -1132,9 +1132,7 @@ about 42000 :file:`FLAC` files or about 115000 :file:`MP3` files at 320 kbps.
 There is no benefit to converting lossy file to lossless formats. The detail
 lost when making the lossy file cannot be recovered.
 
-:file:`AAC (M4A)` is supported on Windows Vista and macOS 10.8 onwards. The
-`Platform Update Supplement <https://support.microsoft.com/en-us/help/2117917/platform-update-supplement-for-windows-vista-and-for-windows-server-20>`_
-is required for Windows Vista.
+:file:`AAC (M4A)` is supported on Windows and macOS.
 
 On Linux, :file:`AAC` playback is disabled by default due to licensing restrictions.
 To enable the playback of :file:`AAC` files,
