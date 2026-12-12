@@ -138,6 +138,26 @@ have a function and fully off if they don't. If the backlight is turned off, the
 
 #### Hotcue Mode
 
+```{figure} ../../_static/controllers/reloop_ready_pads_hotcue.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Hotcue Mode (first page)
+   :figclass: pretty-figures
+
+   Hotcue Mode (first page)
+```
+
+```{figure} ../../_static/controllers/reloop_ready_pads_hotcue_shift.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Hotcue Mode with SHIFT held
+   :figclass: pretty-figures
+
+   Hotcue Mode with {hwlabel}`SHIFT` held
+```
+
 | No. | Control | Function |
 | --- | --- | --- |
 | 1 - 8 | Hotcue Pad (unlit) | Create {term}`hotcue` at the current playposition |
@@ -151,6 +171,16 @@ have a function and fully off if they don't. If the backlight is turned off, the
 
 #### Auto Loop Mode
 
+```{figure} ../../_static/controllers/reloop_ready_pads_auto_loop.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Auto Loop Mode (default loop sizes)
+   :figclass: pretty-figures
+
+   Auto Loop Mode (default loop sizes)
+```
+
 | No. | Control | Function |
 | --- | --- | --- |
 | 1 - 8 | Red Auto Loop Pad | If no pad is lit, create a loop of the pad's size at the current playposition. Pressing an unlit pad while a loop is already active resizes that loop. Pressing a lit pad deactivates the loop. The size of the first pad is set by the {ref}`loop size setting <reloop-ready-settings>`, each following pad doubles it. |
@@ -158,6 +188,26 @@ have a function and fully off if they don't. If the backlight is turned off, the
 | 9 | {hwlabel}`PARAMETER 1` right | Double the loop size of each pad |
 
 #### Manual Loop Mode
+
+```{figure} ../../_static/controllers/reloop_ready_pads_manual_loop.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Manual Loop Mode
+   :figclass: pretty-figures
+
+   Manual Loop Mode
+```
+
+```{figure} ../../_static/controllers/reloop_ready_pads_manual_loop_shift.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Manual Loop Mode with SHIFT held
+   :figclass: pretty-figures
+
+   Manual Loop Mode with {hwlabel}`SHIFT` held
+```
 
 | No. | Control | Function |
 | --- | --- | --- |
@@ -176,6 +226,26 @@ have a function and fully off if they don't. If the backlight is turned off, the
 
 #### Sampler Mode
 
+```{figure} ../../_static/controllers/reloop_ready_pads_sampler.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Sampler Mode (first bank)
+   :figclass: pretty-figures
+
+   Sampler Mode (first bank)
+```
+
+```{figure} ../../_static/controllers/reloop_ready_pads_sampler_shift.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Sampler Mode with SHIFT held
+   :figclass: pretty-figures
+
+   Sampler Mode with {hwlabel}`SHIFT` held
+```
+
 The pads control a bank of 8 samplers (samplers 1 - 8 by default). Each deck selects its bank independently.
 
 | No. | Control | Function |
@@ -188,6 +258,26 @@ The pads control a bank of 8 samplers (samplers 1 - 8 by default). Each deck sel
 | 9 | {hwlabel}`PARAMETER 1` right | Switch to the next bank of 8 samplers (e.g. 1 - 8 → 9 - 16; wraps around after the last full bank) |
 
 #### Pitch Play Mode
+
+```{figure} ../../_static/controllers/reloop_ready_pads_pitch_play.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Pitch Play Mode (middle range, default)
+   :figclass: pretty-figures
+
+   Pitch Play Mode (middle range, default)
+```
+
+```{figure} ../../_static/controllers/reloop_ready_pads_pitch_play_shift.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Pitch Play Mode with SHIFT held
+   :figclass: pretty-figures
+
+   Pitch Play Mode with {hwlabel}`SHIFT` held
+```
 
 Each pad plays the selected {term}`hotcue` (hotcue 1 by default) with the {term}`key` shifted by a number of semitones.
 The pads cover one of three ranges. The pad that plays the hotcue in its original key is lit white.
@@ -207,22 +297,47 @@ The pads cover one of three ranges. The pad that plays the hotcue in its origina
 
 #### Scratch Bank (Beat Jump) Mode
 
+```{figure} ../../_static/controllers/reloop_ready_pads_beatjump.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Beat Jump Mode ("Mixxx" layout, default)
+   :figclass: pretty-figures
+
+   Beat Jump Mode ("Mixxx" layout, default)
+```
+
+```{figure} ../../_static/controllers/reloop_ready_pads_beatjump_alt.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Beat Jump Mode ("Alternative" layout)
+   :figclass: pretty-figures
+
+   Beat Jump Mode ("Alternative" layout)
+```
+
 Mixxx has no scratch banks, so this mode is used for beat jumping instead.
 Which pad jumps how far depends on the {ref}`Beatjump Pad layout <reloop-ready-settings>` setting.
-The smallest jump size is set by the {ref}`loop size setting <reloop-ready-settings>`; the sizes below are the defaults.
-
-| Layout | Pad 1 | Pad 2 | Pad 3 | Pad 4 | Pad 5 | Pad 6 | Pad 7 | Pad 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mixxx (default) | +1 | +2 | +4 | +8 | -1 | -2 | -4 | -8 |
-| Alternative | -1 | +1 | -2 | +2 | -4 | +4 | -8 | +8 |
+The smallest jump size is set by the {ref}`loop size setting <reloop-ready-settings>`; the diagrams show the default sizes.
 
 | No. | Control | Function |
 | --- | --- | --- |
-| 1 - 8 | Cyan Pad | Jump forward (+) or backward (-) by the pad's size in beats (see table above) |
+| 1 - 8 | Cyan Pad | Jump forward (+) or backward (-) by the pad's size in beats (see diagrams above) |
 | 9 | {hwlabel}`PARAMETER 1` left | Halve the jump size of each pad (down to 1/32 beat for the smallest jump) |
 | 9 | {hwlabel}`PARAMETER 1` right | Double the jump size of each pad (up to 64 beats for the smallest jump) |
 
 #### Loop Roll Mode
+
+```{figure} ../../_static/controllers/reloop_ready_pads_loop_roll.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Loop Roll Mode (default loop sizes)
+   :figclass: pretty-figures
+
+   Loop Roll Mode (default loop sizes)
+```
 
 | No. | Control | Function |
 | --- | --- | --- |
@@ -231,6 +346,16 @@ The smallest jump size is set by the {ref}`loop size setting <reloop-ready-setti
 | 9 | {hwlabel}`PARAMETER 1` right | Double the loop size of each pad |
 
 #### Beat Grid Mode
+
+```{figure} ../../_static/controllers/reloop_ready_pads_beat_grid.svg
+   :align: center
+   :width: 65%
+   :figwidth: 100%
+   :alt: Reloop Ready Pads in Beat Grid Mode
+   :figclass: pretty-figures
+
+   Beat Grid Mode
+```
 
 | No. | Control | Function |
 | --- | --- | --- |
