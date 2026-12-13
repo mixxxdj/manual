@@ -226,7 +226,6 @@ Library
   `#15770 <https://github.com/mixxxdj/mixxx/pull/15770>`__
 * WTrackMenu: warn before opening more than 10 tracks in file browser
   `#15828 <https://github.com/mixxxdj/mixxx/pull/15828>`__
-  `#15819 <https://github.com/mixxxdj/mixxx/issues/15819>`__
 * Fix "dataChanged() called with an invalid index range" warning
   `#15937 <https://github.com/mixxxdj/mixxx/pull/15937>`__
   `#14610 <https://github.com/mixxxdj/mixxx/issues/14610>`__
