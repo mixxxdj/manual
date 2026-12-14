@@ -473,6 +473,8 @@ linkcheck_ignore = [
     # Ignore yaeltex.com because Cloudflare blocks CI runners by IP range
     # with 403, even with a browser User-Agent. The link is valid.
     r"^https://yaeltex.com",
+    # Hercules sites serve a Cloudflare challenge (403) to non-browser clients.
+    r"^https?://(www|support|ts)\.hercules\.com/",
 ]
 
 # Avoid freezing during linkcheck

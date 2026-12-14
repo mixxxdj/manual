@@ -1133,7 +1133,7 @@ There is no benefit to converting lossy file to lossless formats. The detail
 lost when making the lossy file cannot be recovered.
 
 :file:`AAC (M4A)` is supported on Windows Vista and macOS 10.8 onwards. The
-`Platform Update Supplement <https://support.microsoft.com/en-us/help/2117917/platform-update-supplement-for-windows-vista-and-for-windows-server-20>`_
+`Platform Update Supplement <https://web.archive.org/web/20201005170835/https://support.microsoft.com/en-us/help/2117917/platform-update-supplement-for-windows-vista-and-for-windows-server-20>`_
 is required for Windows Vista.
 
 On Linux, :file:`AAC` playback is disabled by default due to licensing restrictions.
