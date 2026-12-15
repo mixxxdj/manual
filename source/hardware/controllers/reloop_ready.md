@@ -14,7 +14,7 @@ featuring a built-in 4-channel USB audio interface.
 
 % - [Mapping Forum Thread]() TODO
 
-:::{versionadded} 2.5.1
+:::{versionadded} 2.6.0
 :::
 
 ## Audio Setup
@@ -54,7 +54,7 @@ the following channel assignments are required:
 | 10 | Crossfader | Fades between left and right deck. (make sure the orientation is set correctly in Mixxx) |
 | 11 | Jog Wheel (vinyl mode on) | Touching the top of the platter stops playback, turning it scratches |
 | 11 | Jog Wheel (vinyl mode off) | Temporarily bend the tempo (nudge) |
-| 11 | {hwlabel}`SHIFT` + Jog Wheel | Same as above, but at a third of the speed for finer adjustments |
+| 11 | {hwlabel}`SHIFT` + Jog Wheel (vinyl mode on) | Scratch at a third of the speed for finer adjustments |
 | 12 | Pads | See {ref}`reloop-ready-pads` |
 | 13 | {hwlabel}`VINYL` Button | Toggle vinyl mode of the jog wheel (see above) |
 | 13 | {hwlabel}`SHIFT` + {hwlabel}`VINYL` Button | Toggle Slip Mode |
@@ -63,7 +63,7 @@ the following channel assignments are required:
 | 15 | {hwlabel}`PARAMETER 1/2` Buttons | See {ref}`reloop-ready-pads` |
 | 16 | {hwlabel}`LOOP` Encoder | Halve / double the loop size |
 | 16 | {hwlabel}`LOOP` Button | Set and enable a loop at the current play position |
-| 16 | {hwlabel}`SHIFT` + {hwlabel}`LOOP` Button | Tap to set the track BPM |
+| 16 | {hwlabel}`SHIFT` + {hwlabel}`LOOP` Button | Tap tempo to adjust the playback speed (default). Can be changed with the {ref}`SHIFT + Loop button action <reloop-ready-settings>` setting. |
 | 17 | {hwlabel}`FX` Buttons | Toggle the corresponding effect of the effect unit (left deck: Effect Unit 1, right deck: Effect Unit 2) |
 | 17 | {hwlabel}`SHIFT` + {hwlabel}`FX` Buttons | Load the next effect into the corresponding effect slot |
 | 18 | {hwlabel}`LEVEL` | Effect unit super knob |
@@ -125,8 +125,8 @@ the following channel assignments are required:
 The Reloop Ready features 8 RGB Pads. Their respective assignment can be changed by holding down the {hwlabel}`MODE` button and then pressing one of the respective Pad.
 The Mode being accessed is printed below each pad.
 Most modes use the two parameter buttons (left and right) below the pads. Pressed on their own they act as {hwlabel}`PARAMETER 1`, together with {hwlabel}`SHIFT` as {hwlabel}`PARAMETER 2`.
-Unless a mode lists {hwlabel}`PARAMETER 2` separately, it does the same as {hwlabel}`PARAMETER 1`. If the {ref}`Use Button backlight <reloop-ready-settings>` setting is enabled, those buttons will be backlit if they
-have a function and fully off if they don't. If the backlight is turned off, there is no visual indication.
+Unless a mode lists {hwlabel}`PARAMETER 2` separately, it does the same as {hwlabel}`PARAMETER 1`. If the {ref}`Button backlight <reloop-ready-settings>` setting is "Dim / Bright", those buttons will be dimly lit if they
+have a function and fully off if they don't. With the other settings, there is no visual indication.
 
 ```{figure} ../../_static/controllers/reloop_ready_pads_labelled.svg
    :align: center
@@ -377,8 +377,9 @@ The mapping can be customized in {menuselection}`Preferences --> Controllers -->
 
 | Setting | Description |
 | --- | --- |
-| Use Button backlight | Buttons with an LED stay dimly lit when turned off, so they're easier to see in dark environments (default: on) |
+| Button backlight | Brightness of button LEDs when inactive / active: "Off / Bright", "Off / Dim" or "Dim / Bright" (default). A dim inactive state makes buttons easier to find in the dark. |
 | Channel Knobs Assignment | The controller only has 4 knobs per channel for a 3-band EQ, gain and filter. Choose which 4 are mapped: "Filter, Low, High, Gain" (default), "Filter, Low, Mid, Gain", "Filter, Low, Mid, High" or "Low, Mid, High, Gain" |
-| Loop size of the smallest Pad | Size of the first pad in the Auto Loop, Loop Roll and Beat Jump pad modes (default: 1 beat). Can also be changed with the {hwlabel}`PARAMETER` buttons. |
+| Size of the smallest loop | Size of the first pad in the Auto Loop, Loop Roll and Beat Jump pad modes (default: 1 beat). Can also be changed with the {hwlabel}`PARAMETER` buttons. |
 | Beatjump Pad layout | Arrangement of the pads in the {ref}`Beat Jump pad mode <reloop-ready-pads>`. "Mixxx" (default): top row jumps forward, bottom row backward. "Alternative": pairs of backward/forward jumps with doubling sizes |
+| SHIFT + Loop button action | Action of {hwlabel}`SHIFT` + {hwlabel}`LOOP`: "Tap Tempo" (default, {mixxx:coref}`[ChannelN],tempo_tap`), "Tap BPM (adjust beatgrid)" ({mixxx:coref}`[ChannelN],bpm_tap`) or "Reloop" ({mixxx:coref}`[ChannelN],reloop_toggle`) |
 | Tempo Fader neutral correction (Left/Right Center) | On some units the center notch of the tempo fader does not match the neutral tempo. To correct this, start Mixxx with `--developer`, move the fader into the notch, read the deck's `rate` value in the developer tools and enter it here (default: 0.5) |
