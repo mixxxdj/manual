@@ -328,8 +328,8 @@ use stems in your mixes.
   hidden.
 
 **Stem Label**
-  Shows the name of the stem as stored in the stem file, such as "Drums" or
-  "Vocals". The label is drawn in the stem's color, which is also stored in the
+  Shows the name of the stem as stored in the stem file, such as "drums" or
+  "vocals". The label is drawn in the stem's color, which is also stored in the
   file. The same color is used for that stem in the waveform.
 
 **Stem Mute**
