@@ -282,15 +282,14 @@ You can then change the volume of each stem, mute it, or apply a Quick Effect
 to it while the track plays. See :ref:`djing-stem-mixing` for ideas on how to
 use stems in your mixes.
 
-.. TODO: Uncomment when this screenshot is added.
-  .. figure:: ../_static/2.6/latenight-stem-deck.png
-     :align: center
-     :width: 100%
-     :figwidth: 100%
-     :alt: A deck with a stem file loaded and the stem controls shown
-     :figclass: pretty-figures
+.. figure:: ../_static/stems/latenight-stem-deck.png
+  :align: center
+  :width: 100%
+  :figwidth: 100%
+  :alt: A deck with a stem file loaded and the stem controls shown
+  :figclass: pretty-figures
 
-     A deck with a stem file loaded and the stem controls shown (LateNight)
+  A deck with a stem file loaded and the stem controls shown (LateNight)
 
 **Loading a stem file**
   Drag a stem file onto a deck, or load it with any of the usual methods, to
@@ -310,8 +309,7 @@ use stems in your mixes.
     you want in the submenu, then release :kbd:`Ctrl`. Mixxx mixes the selected
     stems together and loads them as a regular stereo track.
 
-  .. TODO: Uncomment when this screenshot is added.
-    .. figure:: ../_static/2.6/stem-load-menu.png
+    .. figure:: ../_static/stems/stem-load-menu.png
        :align: center
        :figwidth: 100%
        :alt: The stem submenu in the track context menu
@@ -371,8 +369,7 @@ use stems in your mixes.
   volume is adjusted` is enabled, the stem you are adjusting is drawn on top
   of the others when the waveforms overlap.
 
-  .. TODO: Uncomment when these screenshots are added.
-    .. figure:: ../_static/2.6/stem-waveform-overlapping.png
+    .. figure:: ../_static/stems/stem-waveform-overlapping.png
        :align: center
        :width: 100%
        :figwidth: 100%
@@ -381,7 +378,7 @@ use stems in your mixes.
 
        Stem waveforms in overlapping mode
 
-    .. figure:: ../_static/2.6/stem-waveform-stacked.png
+    .. figure:: ../_static/stems/stem-waveform-stacked.png
        :align: center
        :width: 100%
        :figwidth: 100%
@@ -1234,8 +1231,7 @@ Sampler`, and pick the sampler. Its submenu has these options:
   you want, then release :kbd:`Ctrl`. Mixxx mixes the selected stems
   together and loads them into the sampler.
 
-.. TODO: Uncomment when this screenshot is added.
-  .. figure:: ../_static/2.6/stem-sampler-loading.png
+  .. figure:: ../_static/stems/stem-sampler-loading.png
      :align: center
      :figwidth: 100%
      :alt: Loading a single stem into a sampler from the track context menu

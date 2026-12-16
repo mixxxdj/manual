@@ -251,8 +251,7 @@ or impossible with regular stereo tracks.
 See :ref:`interface-stems` for a description of the stem controls in the
 decks.
 
-.. TODO: Uncomment when this screenshot is added.
-  .. figure:: ../_static/2.6/stem-mixing.png
+  .. figure:: ../_static/stems/stem-mixing.png
      :align: center
      :width: 100%
      :figwidth: 100%
