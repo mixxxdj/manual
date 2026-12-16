@@ -346,8 +346,9 @@ same way.
 .. warning:: Stem mixing needs more CPU than playing regular tracks, because
              Mixxx decodes and time-stretches four streams per deck instead of
              one. On slower computers, increase the audio buffer size in
-             :menuselection:`Preferences --> Sound Hardware`, or load the
-             pre-mixed stereo track for decks where you don't need the stems.
+             :menuselection:`Preferences --> Sound Hardware`, use a faster
+             time-stretching algorithm, or load the pre-mixed stereo track for
+             decks where you don't need the stems.
 
 .. _djing-recording-your-mix:
 

@@ -393,7 +393,8 @@ use stems in your mixes.
 .. note:: Stem mixing decodes and processes four stereo streams per deck
           instead of one, so it needs more CPU. If you hear dropouts, try a
           larger audio buffer in :menuselection:`Preferences --> Sound
-          Hardware`, or load the pre-mixed stereo track instead.
+          Hardware`, use a faster time-stretching algorithm, or load the
+          pre-mixed stereo track instead.
 
 .. _interface-button-grid:
 
