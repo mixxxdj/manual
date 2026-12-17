@@ -683,6 +683,9 @@ Library
 * Don't lose the library directory when relinking it into itself
   `#17561 <https://github.com/mixxxdj/mixxx/pull/17561>`__
   `#17560 <https://github.com/mixxxdj/mixxx/issues/17560>`__
+* Don't temporary hide the track rows when hiding is cancelled
+  `#17642 <https://github.com/mixxxdj/mixxx/pull/17642>`__
+  `#17635 <https://github.com/mixxxdj/mixxx/issues/17635>`__
 
 Engine
 ^^^^^^
@@ -802,6 +805,9 @@ Miscellaneous
 * Fix MIDI learning wizard not showing up
   `#17343 <https://github.com/mixxxdj/mixxx/pull/17343>`__
   `#17155 <https://github.com/mixxxdj/mixxx/issues/17155>`__
+* AnalyzerKey: only weight the global key over the analyzed part in fast analysis
+  `#17654 <https://github.com/mixxxdj/mixxx/pull/17654>`__
+  `#17653 <https://github.com/mixxxdj/mixxx/issues/17653>`__
 
 .. _v2-5-6:
 
@@ -820,7 +826,6 @@ Library
   `#15770 <https://github.com/mixxxdj/mixxx/pull/15770>`__
 * WTrackMenu: warn before opening more than 10 tracks in file browser
   `#15828 <https://github.com/mixxxdj/mixxx/pull/15828>`__
-  `#15819 <https://github.com/mixxxdj/mixxx/issues/15819>`__
 * Fix "dataChanged() called with an invalid index range" warning
   `#15937 <https://github.com/mixxxdj/mixxx/pull/15937>`__
   `#14610 <https://github.com/mixxxdj/mixxx/issues/14610>`__
