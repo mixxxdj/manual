@@ -335,9 +335,7 @@ A stem file contains five stereo audio streams: the pre-mixed track and four
 stems. The names and colors of the stems are read from the file and shown in
 the decks and waveforms.
 
-The original format uses AAC or ALAC audio. Mixxx can also read stem files
-that use other codecs, as long as all streams use the same codec and sample
-rate.
+Mixxx can read stem files generated in either AAC or ALAC audio.
 
 Stem files appear in the library like any other track and are analyzed in the
 same way.
