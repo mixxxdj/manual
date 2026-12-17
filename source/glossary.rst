@@ -102,6 +102,14 @@ Glossary of Terms
      A mixing technique used to establish a similar tempo with two or more tracks,
      making them sound like just one track.
 
+   stem
+   stem file
+     A stem is one part of a song, such as the drums, bass, melody or vocals,
+     stored as its own audio track. A stem file (:file:`.stem.mp4`) contains a
+     pre-mixed stereo version of the song plus four stems, following the
+     open stem format created by Native Instruments. Mixxx can play the stems
+     separately so you can mix them independently, see :ref:`interface-stems`.
+
    beatgrid
      A series of markers that point to the location of beats within the track.
      Beatgrids are used for advanced mixing functions such as track

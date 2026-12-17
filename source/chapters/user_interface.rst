@@ -269,6 +269,130 @@ then toggling the :menuselection:`Skin Settings --> Parallel Waveforms` option.
 * **Track ending notification**: If the waveform overview flashes red, only 30
   seconds are left before the track reaches the end.
 
+.. _interface-stems:
+
+Stem Controls
+-------------
+
+.. versionadded:: 2.6
+
+When a :term:`stem file <stem>` is loaded into a deck, the deck plays each
+stem (for example drums, bass, melody and vocals) as a separate audio channel.
+You can then change the volume of each stem, mute it, or apply a Quick Effect
+to it while the track plays. See :ref:`djing-stem-mixing` for ideas on how to
+use stems in your mixes.
+
+.. figure:: ../_static/stems/latenight-stem-deck.png
+  :align: center
+  :width: 100%
+  :figwidth: 100%
+  :alt: A deck with a stem file loaded and the stem controls shown
+  :figclass: pretty-figures
+
+  A deck with a stem file loaded and the stem controls shown (LateNight)
+
+**Loading a stem file**
+  Drag a stem file onto a deck, or load it with any of the usual methods, to
+  load it for stem mixing. Each stem then gets its own controls.
+
+  For more choices, right-click a stem file in the library and open
+  :menuselection:`Load to --> Deck`. Each deck has a submenu with these
+  options:
+
+  * :guilabel:`Load for stem mixing`: Loads all stems with individual stem
+    controls. This is the same as dragging the track onto the deck.
+  * :guilabel:`Load pre-mixed stereo track`: Loads the stereo mix stored in the
+    file, like a regular track. No stem controls are shown.
+  * :guilabel:`Load the "<name>" stem`: Loads only that stem, for example only
+    the vocals, as a regular stereo track.
+  * To load several stems at once, hold :kbd:`Ctrl` while you click the stems
+    you want in the submenu, then release :kbd:`Ctrl`. Mixxx mixes the selected
+    stems together and loads them as a regular stereo track.
+
+    .. figure:: ../_static/stems/stem-load-menu.png
+       :align: center
+       :figwidth: 100%
+       :alt: The stem submenu in the track context menu
+       :figclass: pretty-figures
+
+       The stem submenu in the library's track context menu
+
+**Showing and hiding the stem controls**
+  The stem controls only appear when a stem file is loaded for stem mixing.
+  To save space, you can collapse them:
+
+  * **LateNight** and **Tango**: Click the button to the left of the waveforms.
+  * **Deere**: Click the :guilabel:`STEMS` button in the toolbar.
+
+  The stems keep playing with their current settings while the controls are
+  hidden.
+
+**Stem Label**
+  Shows the name of the stem as stored in the stem file, such as "drums" or
+  "vocals". The label is drawn in the stem's color, which is also stored in the
+  file. The same color is used for that stem in the waveform.
+
+**Stem Mute**
+  Silences the stem. Click it again to bring the stem back.
+
+**Stem Volume Knob**
+  Adjusts the volume of the stem. Right-click or double-click the knob to reset
+  it to full volume.
+
+**Stem Quick Effect**
+  Each stem has its own Quick Effect slot that works like the deck's
+  :ref:`Quick Effect <interface-eq-gain>`. Choose an effect chain preset from
+  the drop-down list, toggle it on or off with the button, and adjust it with
+  the Super knob. For example, you can put a filter on the drums only, or add
+  an echo to the vocals.
+
+  .. hint:: To change which chain presets appear in the drop-down list, go to
+            :menuselection:`Preferences --> Effects --> Quick Effect Chain
+            Presets`.
+
+**Stem waveforms**
+  When a stem file is loaded for stem mixing, the waveform summary draws each
+  stem in its own color. Muting a stem or lowering its volume is reflected in
+  the waveform, so you can see at a glance which parts of the track are
+  currently playing.
+
+  You can choose how the stem waveforms are drawn in
+  :menuselection:`Preferences --> Waveforms`:
+
+  * :guilabel:`Overlapping` (default): All stems are drawn on top of each
+    other in the same space.
+  * :guilabel:`Stacked`: Each stem gets its own horizontal lane in the
+    waveform. The stem controls line up next to their lane.
+
+  The same section of the preferences lets you change the opacity of the stem
+  waveforms and their outlines. If :guilabel:`Move channel to foreground when
+  volume is adjusted` is enabled, the stem you are adjusting is drawn on top
+  of the others when the waveforms overlap.
+
+    .. figure:: ../_static/stems/stem-waveform-overlapping.png
+       :align: center
+       :width: 100%
+       :figwidth: 100%
+       :alt: Stem waveforms in overlapping mode
+       :figclass: pretty-figures
+
+       Stem waveforms in overlapping mode
+
+    .. figure:: ../_static/stems/stem-waveform-stacked.png
+       :align: center
+       :width: 100%
+       :figwidth: 100%
+       :alt: Stem waveforms in stacked mode
+       :figclass: pretty-figures
+
+       Stem waveforms in stacked mode
+
+.. note:: Stem mixing decodes and processes four stereo streams per deck
+          instead of one, so it needs more CPU. If you hear dropouts, try a
+          larger audio buffer in :menuselection:`Preferences --> Sound
+          Hardware`, use a faster time-stretching algorithm, or load the
+          pre-mixed stereo track instead.
+
 .. _interface-button-grid:
 
 Deck Options Button Grid
@@ -1083,6 +1207,43 @@ The Sampler section can be **hidden** in the
 :guilabel:`SAMPLERS` button at the top of the user interface, or use the specific
 :ref:`appendix-shortcuts` to show or hide the section.
 
+.. _interface-sampler-stems:
+
+Loading Stems into Samplers
+---------------------------
+
+.. versionadded:: 2.6
+
+Samplers do not have :ref:`stem controls <interface-stems>`, but you can still
+load parts of a :term:`stem file <stem>` into them. This is a quick way to
+pull out a vocal line, a drum break or a bass riff and play it on top of
+your mix.
+
+If you drag a stem file onto a sampler, the sampler plays the pre-mixed stereo
+track, like it does for any other file. To choose which stems are loaded,
+right-click the track in the library, open :menuselection:`Load to -->
+Sampler`, and pick the sampler. Its submenu has these options:
+
+* :guilabel:`Load pre-mixed stereo track`: Loads the full stereo mix.
+* :guilabel:`Load the "<name>" stem`: Loads only that stem, for example only
+  the vocals.
+* To load several stems at once, hold :kbd:`Ctrl` while you click the stems
+  you want, then release :kbd:`Ctrl`. Mixxx mixes the selected stems
+  together and loads them into the sampler.
+
+  .. figure:: ../_static/stems/stem-sampler-loading.png
+     :align: center
+     :figwidth: 100%
+     :alt: Loading a single stem into a sampler from the track context menu
+     :figclass: pretty-figures
+
+     Loading a single stem into a sampler
+
+.. hint:: Combine this with a saved loop or hotcue to keep a short phrase
+          ready to play. For example, load only the vocals of a track into a
+          sampler, jump to a saved loop around a catchy line, and trigger it
+          over another track whenever you want.
+
 Waveform Display
 ----------------
 
@@ -1099,8 +1260,8 @@ Waveform Display
 * **Hotcue marker**: Indicate the position and number of a :term:`hotcue`
   point if set.
 
-Track Information Display
--------------------------
+Sample Track Information Display
+--------------------------------
 
 **Track Artist/Title**
   The artist and title of the track that was loaded into a sampler deck is

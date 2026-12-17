@@ -234,6 +234,119 @@ detect the key of a track and will display it in the library and the decks. The
 notation which is used to display a key can be changed in :ref:`Key Detection
 Preferences <configuration-key-detection>`.
 
+.. _djing-stem-mixing:
+
+Stem Mixing
+===========
+
+.. versionadded:: 2.6
+
+Stems are separate audio tracks for the different parts of a song, typically
+drums, bass, melody (or other instruments) and vocals. A :term:`stem file
+<stem>` contains all of them, plus a pre-mixed stereo version of the song.
+When you load a stem file into a deck, Mixxx lets you control each stem on
+its own while the track plays. This opens up mixing techniques that are hard
+or impossible with regular stereo tracks.
+
+See :ref:`interface-stems` for a description of the stem controls in the
+decks.
+
+  .. figure:: ../_static/stems/stem-mixing.png
+     :align: center
+     :width: 100%
+     :figwidth: 100%
+     :alt: Mixing the vocals of one track with the instrumental of another
+     :figclass: pretty-figures
+
+     Mixing the vocals of one track with the instrumental of another
+
+Ideas for mixing with stems
+---------------------------
+
+**Acapellas and instrumentals**
+  Mute everything but the vocals on one deck, and mute the vocals on another
+  deck. You now have a live mashup of the vocals of one track over the
+  instrumental of another. Make sure the tracks are in compatible keys, see
+  :ref:`harmonic-mixing`.
+
+**Cleaner transitions**
+  Two basslines or two vocal lines playing at the same time often sound muddy.
+  Instead of cutting the low frequencies with the EQ, which also affects the
+  kick drum and other instruments, turn down or mute the bass stem of the
+  outgoing track as the new bassline comes in. In the same way, you can mute
+  the vocals of the outgoing track so they don't clash with the vocals of the
+  incoming track.
+
+**Building and releasing tension**
+  Mute the drums for a breakdown, then bring them back in on the drop. Or
+  strip a track down to only its drums and slowly bring the other stems back
+  in, one by one.
+
+**Effects on a single stem**
+  Each stem has its own Quick Effect. Apply a filter sweep to the drums only,
+  or an echo to the last word of a vocal line, while the rest of the track
+  plays untouched.
+
+**Samples from stems**
+  Load a single stem, or a selection of stems, into a sampler to play a vocal
+  phrase or a drum break on top of your mix. See
+  :ref:`interface-sampler-stems`.
+
+.. hint:: Many :ref:`controller mappings <advanced-controller>` that come
+          with Mixxx support stems, for example by putting the stem volume and
+          mute controls on a separate layer. Check the documentation of your
+          controller in :ref:`hardware-manuals` to see if and how stems are
+          supported.
+
+Getting stem files
+------------------
+
+Mixxx does not separate stems from regular tracks in real time. You need
+stem files that were prepared in advance.
+
+**Buying stem files**
+  Some online music stores sell tracks in the stem format. These files usually
+  have the :file:`.stem.mp4` file extension.
+
+**Creating stem files**
+  If you already have the separate stems of a track, for example your own
+  productions, you can create a stem file with the free
+  `Stem Creator Tool <https://www.stems-music.com/stem-creator-tool/>`_ from
+  Native Instruments.
+
+  .. note:: The Stem Creator Tool can export unmastered stems together with
+            mastering settings that are meant to be applied during playback.
+            Mixxx does not support this. Export pre-mastered stems instead,
+            with the embedded mastering disabled.
+
+**Converting existing tracks**
+  Several tools can split a regular stereo track into stems using machine
+  learning and save the result as a stem file. One example is
+  `stemgen <https://github.com/acolombier/stemgen>`_, a command-line tool
+  written by a Mixxx developer. The quality of the result depends on the
+  track and on the tool you use.
+
+Supported stem formats
+----------------------
+
+Mixxx supports stem files that follow the open stem format created by Native
+Instruments, with the :file:`.stem.mp4` or :file:`.stem.m4a` file extension.
+A stem file contains five stereo audio streams: the pre-mixed track and four
+stems. The names and colors of the stems are read from the file and shown in
+the decks and waveforms.
+
+Mixxx can read stem files generated in either AAC or ALAC audio.
+
+Stem files appear in the library like any other track and are analyzed in the
+same way.
+
+.. warning:: Stem mixing needs more CPU than playing regular tracks, because
+             Mixxx decodes and time-stretches four streams per deck instead of
+             one. On slower computers, increase the audio buffer size in
+             :menuselection:`Preferences --> Sound Hardware`, use a faster
+             time-stretching algorithm, or load the pre-mixed stereo track for
+             decks where you don't need the stems.
+
 .. _djing-recording-your-mix:
 
 Recording Your Mix
