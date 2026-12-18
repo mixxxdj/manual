@@ -11,7 +11,7 @@ Changelog
 
 .. _v2-5-7:
 
-`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`__ (2026-12-18)
+`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`__ (2026-12-19)
 --------------------------------------------------------------------------
 
 Controller Mappings
