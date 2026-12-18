@@ -95,6 +95,9 @@ Library
   `#17642 <https://github.com/mixxxdj/mixxx/pull/17642>`__
   `#17635 <https://github.com/mixxxdj/mixxx/issues/17635>`__
 * Skip blank lines when importing M3U playlists `#17715 <https://github.com/mixxxdj/mixxx/pull/17715>`__
+* Update the play counter when deleting several playlists
+  `#17648 <https://github.com/mixxxdj/mixxx/pull/17648>`__
+  `#17647 <https://github.com/mixxxdj/mixxx/issues/17647>`__
 
 Engine
 ^^^^^^
