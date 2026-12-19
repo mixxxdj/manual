@@ -1132,13 +1132,8 @@ about 42000 :file:`FLAC` files or about 115000 :file:`MP3` files at 320 kbps.
 There is no benefit to converting lossy file to lossless formats. The detail
 lost when making the lossy file cannot be recovered.
 
-:file:`AAC (M4A)` is supported on Windows Vista and macOS 10.8 onwards. The
-`Platform Update Supplement <https://web.archive.org/web/20201005170835/https://support.microsoft.com/en-us/help/2117917/platform-update-supplement-for-windows-vista-and-for-windows-server-20>`_
-is required for Windows Vista.
-
-On Linux, :file:`AAC` playback is disabled by default due to licensing restrictions.
-To enable the playback of :file:`AAC` files,
-`build Mixxx from source with m4a/AAC files support <https://github.com/mixxxdj/mixxx/wiki/Compiling-On-Linux#user-content-optional-build-with-m4aaac-file-support>`_.
+:file:`AAC (M4A)` is supported on Windows, macOS and Linux. On Linux, Mixxx decodes
+these files with FFmpeg.
 
 .. warning:: :term:`DRM` protected files, such as m4p files purchased in the
              iTunes Store in 2009 or earlier, are not supported.
