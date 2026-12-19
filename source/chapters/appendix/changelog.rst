@@ -604,7 +604,7 @@ Target support
 
 .. _v2-5-7:
 
-`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`__ (unreleased)
+`2.5.7 <https://github.com/mixxxdj/mixxx/milestone/56>`__ (2026-12-19)
 --------------------------------------------------------------------------
 
 Controller Mappings
@@ -613,6 +613,7 @@ Controller Mappings
 
 * Allen & Heath Xone K3: Update midi mappings (backport `#16453 <https://github.com/mixxxdj/mixxx/pull/16453>`__\ ) `#16496 <https://github.com/mixxxdj/mixxx/pull/16496>`__
 * Hercules DJControl Inpulse 500: fix Vinyl button, deck B Shift+Play and beat-align LED `#17082 <https://github.com/mixxxdj/mixxx/pull/17082>`__
+* Hercules DJ Control MP3 e2: don't reset rate on load when sync is on `#17632 <https://github.com/mixxxdj/mixxx/pull/17632>`__
 * Numark DJ2GO2 Touch: fix bug with preview deck `#16844 <https://github.com/mixxxdj/mixxx/pull/16844>`__
 * Numark Mixtrack 3: fix settings bool evaluation `#16708 <https://github.com/mixxxdj/mixxx/pull/16708>`__
 * Pioneer DDJ-400: unmap headphones mixing knob `#17121 <https://github.com/mixxxdj/mixxx/pull/17121>`__
@@ -686,6 +687,10 @@ Library
 * Don't temporary hide the track rows when hiding is cancelled
   `#17642 <https://github.com/mixxxdj/mixxx/pull/17642>`__
   `#17635 <https://github.com/mixxxdj/mixxx/issues/17635>`__
+* Skip blank lines when importing M3U playlists `#17715 <https://github.com/mixxxdj/mixxx/pull/17715>`__
+* Update the play counter when deleting several playlists
+  `#17648 <https://github.com/mixxxdj/mixxx/pull/17648>`__
+  `#17647 <https://github.com/mixxxdj/mixxx/issues/17647>`__
 
 Engine
 ^^^^^^
@@ -707,6 +712,7 @@ Engine
 * Fix Hotcue 350 hours before song start, caused by a race condition with quantize control
   `#16743 <https://github.com/mixxxdj/mixxx/pull/16743>`__
   `#16320 <https://github.com/mixxxdj/mixxx/issues/16320>`__
+* Ensure correct values for ``beat_next``\ , ``beat_closest`` and ``beat_distance`` after seek `#17663 <https://github.com/mixxxdj/mixxx/pull/17663>`__
 
 Preferences
 ^^^^^^^^^^^
@@ -750,6 +756,9 @@ Target support
 * Fix Linux X11 dock integration
   `#17422 <https://github.com/mixxxdj/mixxx/pull/17422>`__
   `#16090 <https://github.com/mixxxdj/mixxx/issues/16090>`__
+* Improve attribution of thirid party licenses, accessible via the About Box
+  `#17683 <https://github.com/mixxxdj/mixxx/pull/17683>`__
+  `#17665 <https://github.com/mixxxdj/mixxx/pull/17665>`__
 
 Miscellaneous
 ^^^^^^^^^^^^^
@@ -808,6 +817,8 @@ Miscellaneous
 * AnalyzerKey: only weight the global key over the analyzed part in fast analysis
   `#17654 <https://github.com/mixxxdj/mixxx/pull/17654>`__
   `#17653 <https://github.com/mixxxdj/mixxx/issues/17653>`__
+* Waveform Overview: correct cue positions in vertical mode `#17689 <https://github.com/mixxxdj/mixxx/pull/17689>`__
+* Fix two small memory leaks in WSearchRelatedTracksMenu and WTrackProperty `#17702 <https://github.com/mixxxdj/mixxx/pull/17702>`__
 
 .. _v2-5-6:
 
