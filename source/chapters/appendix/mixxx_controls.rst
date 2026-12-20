@@ -1054,7 +1054,7 @@ Any control listed above for :mixxx:cogroupref:`[ChannelN]` will work for a samp
                    [PreviewDeckN],beatsync
                    [SamplerN],beatsync
 
-  :term:`Syncs <sync>` the :term:`tempo` and phase (depending on quantize) to that of the other track (if :term:`BPM` is detected on both).
+   :term:`Syncs <sync>` the :term:`tempo` and phase (depending on quantize) to that of the other track (if :term:`BPM` is detected on both).
 
    :range: binary
    :feedback: The :guilabel:`Sync` button flashes and the :term:`tempo` slider snaps to the appropriate value.
@@ -5009,11 +5009,37 @@ The ``[Mixer Profile]`` group
    .. versionadded:: 2.0.0
 
 
+Deprecated groups
+~~~~~~~~~~~~~~~~~~~
+
+.. mixxx:controlgroup:: [Microphone]
+
+   The :mixxx:cogroupref:`[Microphone]` group contains a control for showing the microphone section in the :term:`user interface <GUI>` of Mixxx.
+
+   .. deprecated:: 2.4.0
+      Use :mixxx:cogroupref:`[Skin]` instead.
+
+.. mixxx:controlgroup:: [PreviewDeck]
+
+   The :mixxx:cogroupref:`[PreviewDeck]` group contains a control for showing the preview deck in the :term:`user interface <GUI>` of Mixxx.
+
+   .. deprecated:: 2.4.0
+      Use :mixxx:cogroupref:`[Skin]` instead.
+
+.. mixxx:controlgroup:: [Samplers]
+
+   The :mixxx:cogroupref:`[Samplers]` group contains controls for showing sampler banks in the :term:`user interface <GUI>` of Mixxx.
+
+   .. deprecated:: 2.4.0
+      Use :mixxx:cogroupref:`[Skin]` instead.
+
+
 Deprecated controls
 ~~~~~~~~~~~~~~~~~~~
 
 These controls have been deprecated and may be removed in a future version of Mixxx.
 In the meantime, skins and controller mappings that still use them will keep working, but using the suggested alternatives is strongly recommended.
+
 
 .. mixxx:control:: [Master],audio_latency_usage
 
