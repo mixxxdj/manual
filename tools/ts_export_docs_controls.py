@@ -136,6 +136,11 @@ def range_and_readonly(fl: nodes.field_list | None) -> tuple[list[str], bool]:
     if fl is None:
         return [], False
 
+    # Ranges given as a table declare read-only in the field name
+    table_range = field_text(fl, "Range (read-only)")
+    if table_range:
+        return table_range, True
+
     val_range = field_text(fl, "Range")
     is_read_only = False
 
