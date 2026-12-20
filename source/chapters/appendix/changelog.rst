@@ -89,6 +89,7 @@ STEM File Support
   `#14764 <https://github.com/mixxxdj/mixxx/issues/14764>`__
   `#17416 <https://github.com/mixxxdj/mixxx/pull/17416>`__
   `#17410 <https://github.com/mixxxdj/mixxx/issues/17410>`__
+  `#17475 <https://github.com/mixxxdj/mixxx/pull/17475>`__
 * Add analyser support for stem
   `#13106 <https://github.com/mixxxdj/mixxx/pull/13106>`__
   `#16398 <https://github.com/mixxxdj/mixxx/pull/16398>`__
@@ -100,6 +101,7 @@ STEM File Support
 * Multithreaded Rubberband (Smooth keylock support)
   `#13143 <https://github.com/mixxxdj/mixxx/pull/13143>`__
   `#13649 <https://github.com/mixxxdj/mixxx/pull/13649>`__
+  `#17464 <https://github.com/mixxxdj/mixxx/pull/17464>`__
 * Allow cloning stem decks
   `#15501 <https://github.com/mixxxdj/mixxx/pull/15501>`__
   `#15093 <https://github.com/mixxxdj/mixxx/issues/15093>`__
@@ -175,10 +177,11 @@ Library
   `#16470 <https://github.com/mixxxdj/mixxx/pull/16470>`__
   `#15037 <https://github.com/mixxxdj/mixxx/pull/15037>`__
   `#13632 <https://github.com/mixxxdj/mixxx/pull/13632>`__
-* Tracks table: right-align playlist position and ReplayGain column
+* Tracks table: right-align playlist position, played and ReplayGain column
   `#16906 <https://github.com/mixxxdj/mixxx/pull/16906>`__
   `#15144 <https://github.com/mixxxdj/mixxx/pull/15144>`__
   `#14997 <https://github.com/mixxxdj/mixxx/issues/14997>`__
+  `#17573 <https://github.com/mixxxdj/mixxx/pull/17573>`__
 * Tracks table: also apply library font size to header
   `#15392 <https://github.com/mixxxdj/mixxx/pull/15392>`__
   `#15476 <https://github.com/mixxxdj/mixxx/pull/15476>`__
@@ -201,6 +204,9 @@ Library
 * Playlists: add 'Unlock all' and 'Delete all unlocked' menu actions
   `#14091 <https://github.com/mixxxdj/mixxx/pull/14091>`__
   `#8960 <https://github.com/mixxxdj/mixxx/issues/8960>`__
+* Playlists: Don't allow to delete locked playlists
+  `#17631 <https://github.com/mixxxdj/mixxx/pull/17631>`__
+  `#17630 <https://github.com/mixxxdj/mixxx/issues/17630>`__
 * Library: enable drag'n'drop of directories
   `#15688 <https://github.com/mixxxdj/mixxx/pull/15688>`__
   `#5100 <https://github.com/mixxxdj/mixxx/issues/5100>`__
@@ -229,6 +235,9 @@ Library
 * Tag Fetcher: show the real error when Cover Art Archive fails
   `#17427 <https://github.com/mixxxdj/mixxx/pull/17427>`__
   `#11903 <https://github.com/mixxxdj/mixxx/issues/11903>`__
+* Apply library font preference to feature pages
+  `#17553 <https://github.com/mixxxdj/mixxx/pull/17553>`__
+  `#10040 <https://github.com/mixxxdj/mixxx/issues/10040>`__
 
 Effects
 ^^^^^^^
@@ -329,6 +338,7 @@ Waveforms
   `#16297 <https://github.com/mixxxdj/mixxx/issues/16297>`__
   `#13491 <https://github.com/mixxxdj/mixxx/pull/13491>`__
   `#17394 <https://github.com/mixxxdj/mixxx/pull/17394>`__
+  `#17725 <https://github.com/mixxxdj/mixxx/pull/17725>`__
   `#14656 <https://github.com/mixxxdj/mixxx/pull/14656>`__
   `#14037 <https://github.com/mixxxdj/mixxx/issues/14037>`__
 * Fix: waveform overview seeking
@@ -351,6 +361,11 @@ Waveforms
 * Warn when running OpenGL waveforms on Wayland
   `#16014 <https://github.com/mixxxdj/mixxx/pull/16014>`__
   `#16013 <https://github.com/mixxxdj/mixxx/issues/16013>`__
+* Stacked waveform: fix EQ scaling
+  `#17129 <https://github.com/mixxxdj/mixxx/pull/17129>`__
+  `#17128 <https://github.com/mixxxdj/mixxx/issues/17128>`__
+* Stacked waveform: select always Stereo `#17582 <https://github.com/mixxxdj/mixxx/pull/17582>`__
+* Use configured RGB colors in overview renderer `#17065 <https://github.com/mixxxdj/mixxx/pull/17065>`__
 
 Auto-DJ
 ^^^^^^^
@@ -397,6 +412,8 @@ Controller Mappings
 * Reloop Beatmix 2/4: implement shift+jog wheel seek
   `#15575 <https://github.com/mixxxdj/mixxx/pull/15575>`__
   `#12334 <https://github.com/mixxxdj/mixxx/issues/12334>`__
+* Reloop Ready: add new mapping
+  `#4513 <https://github.com/mixxxdj/mixxx/pull/4513>`__
 * Traktor MX2: add new Mapping
   `#16246 <https://github.com/mixxxdj/mixxx/pull/16246>`__
   `#16566 <https://github.com/mixxxdj/mixxx/pull/16566>`__
@@ -416,6 +433,7 @@ Controller Mappings
 * Traktor Kontrol S4 MK3: various improvements `#15216 <https://github.com/mixxxdj/mixxx/pull/15216>`__
 * Traktor Kontrol S4 MK3: Add alternative modes for a few controls. `#15664 <https://github.com/mixxxdj/mixxx/pull/15664>`__
 * Traktor Kontrol S4 MK3: fix order of hotcue colors (for color select mode) `#16723 <https://github.com/mixxxdj/mixxx/pull/16723>`__
+* Traktor Kontrol S4 MK3: fix default pad layout mapping `#17460 <https://github.com/mixxxdj/mixxx/pull/17460>`__
 * Yaeltex Minimixxx: fix shift-pitch behavior `#16655 <https://github.com/mixxxdj/mixxx/pull/16655>`__
 
 Controller Backend
@@ -535,6 +553,7 @@ Skins
   `#14423 <https://github.com/mixxxdj/mixxx/pull/14423>`__
   `#17102 <https://github.com/mixxxdj/mixxx/pull/17102>`__
   `#17091 <https://github.com/mixxxdj/mixxx/issues/17091>`__
+  `#17730 <https://github.com/mixxxdj/mixxx/pull/17730>`__
 * Drop Hotcue or main Cue button onto Play button to latch ``play``
   `#14179 <https://github.com/mixxxdj/mixxx/pull/14179>`__
   `#14178 <https://github.com/mixxxdj/mixxx/pull/14178>`__
@@ -573,6 +592,8 @@ Skins
   `#16872 <https://github.com/mixxxdj/mixxx/pull/16872>`__
   `#16255 <https://github.com/mixxxdj/mixxx/pull/16255>`__
   `#14243 <https://github.com/mixxxdj/mixxx/issues/14243>`__
+* Show the current control value in skin widgets `#17598 <https://github.com/mixxxdj/mixxx/pull/17598>`__
+* Fix loading shipped fonts `#17717 <https://github.com/mixxxdj/mixxx/pull/17717>`__
 
 Target support
 ^^^^^^^^^^^^^^
@@ -595,6 +616,7 @@ Target support
   `#16810 <https://github.com/mixxxdj/mixxx/pull/16810>`__
   `#16515 <https://github.com/mixxxdj/mixxx/pull/16515>`__
   `#15958 <https://github.com/mixxxdj/mixxx/pull/15958>`__
+  `#17694 <https://github.com/mixxxdj/mixxx/pull/17694>`__
 * Provide an AppImage build: Supports glibc >= 2.28 (>= Ubuntu Cosmic 18.10)
   `#17298 <https://github.com/mixxxdj/mixxx/pull/17298>`__
   `#17461 <https://github.com/mixxxdj/mixxx/pull/17461>`__
