@@ -34,6 +34,6 @@ do
         printf '/:version/%s/* /%s/%s/404.html  404\n' "$lang" "$LATEST_VERSION" "$lang" >> build/html/_redirects
         printf '/:version/*    /:version/%s/:splat    301 Language=%s\n' "$lang" "$(printf "%s" "$lang"  | sed 's/_/-/g')" >> build/html/_redirects
     fi
-    make versionedhtml SPHINXOPTS="-j $(nproc) -Dlanguage=$lang"
+    make versionedhtml SPHINXOPTS="-j $(nproc 2>/dev/null) -Dlanguage=$lang -Dhtml_baseurl=https://manual.mixxx.org/latest/${lang}/"
     i=$((i + 1))
 done
