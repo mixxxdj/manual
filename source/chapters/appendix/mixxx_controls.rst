@@ -1054,7 +1054,7 @@ Any control listed above for :mixxx:cogroupref:`[ChannelN]` will work for a samp
                    [PreviewDeckN],beatsync
                    [SamplerN],beatsync
 
-  :term:`Syncs <sync>` the :term:`tempo` and phase (depending on quantize) to that of the other track (if :term:`BPM` is detected on both).
+   :term:`Syncs <sync>` the :term:`tempo` and phase (depending on quantize) to that of the other track (if :term:`BPM` is detected on both).
 
    :range: binary
    :feedback: The :guilabel:`Sync` button flashes and the :term:`tempo` slider snaps to the appropriate value.
