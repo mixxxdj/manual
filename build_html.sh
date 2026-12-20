@@ -15,7 +15,7 @@ printf '/           /latest/              302\n' > build/html/_redirects
 
 for lang in $LANGUAGES
 do
-    printf '/latest/%s     /latest/%s/           301\n' "$lang" "$lang" >> build/html/_redirects
+    printf '/latest/%s     /latest/%s/index.html 301\n' "$lang" "$lang" >> build/html/_redirects
     printf '/latest/%s/*   /%s/%s/:splat         200\n' "$lang" "$LATEST_VERSION" "$lang" >> build/html/_redirects
 done
 
