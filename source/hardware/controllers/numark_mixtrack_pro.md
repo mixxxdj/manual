@@ -2,98 +2,144 @@
 
 # Numark Mixtrack Pro
 
+The **Numark Mixtrack Pro** is functionally identical to the {ref}`Numark Mixtrack <numark-mixtrack>`, but includes a built-in USB audio interface.
 
-This is the same as the {ref}`Numark Mixtrack <numark-mixtrack>` with the addition of an integrated sound card. This product has been discontinued and succeeded by the {ref}`Numark Mixtrack Pro 3 <numark-mixtrack-pro-3>`.
+This model has been discontinued and was succeeded by the {ref}`Numark Mixtrack Pro 3 <numark-mixtrack-pro-3>`.
 
--  [Manufacturer’s product page](http://www.numark.com/product/mixtrackpro)
+- [Manufacturer's product page](http://www.numark.com/product/mixtrackpro)
+- [Mixxx forum thread](https://mixxx.discourse.group/t/numark-mixtrack-pro-by-vespadj/32635)
 
 :::{versionadded} 1.8.2
 :::
+
+:::{versionchanged} 2.6.x
+   Fixed errors and warnings; added new functions with configurable settings.
+:::
+
+## Overview
+
+The Mixtrack Pro combines traditional two-deck controls with an integrated sound card for main and headphone outputs.
+
+It is compatible with Mixxx and supports plug-and-play operation on most systems.
+
+(audio-interface)=
+
+## Audio Interface
+
+| # | Name | Function |
+| --- | --- | --- |
+| 30 | **OUTPUT 1** (RCA) | Main mix output to speakers or amplifier. |
+| 29 | **OUTPUT 2** (RCA) | Cue channel for headphone monitoring. |
+| 31 | **HEADPHONES** (1/4") | Mirrors the cue channel. |
+| 32 | **MIC GAIN** | Controls the microphone level sent to the main mix. |
+| 33 | **MIC THROUGH** (1/4") | Mic input directly mixed into the master output (not routed to the computer). |
+
+Typical configuration in Mixxx:
+
+- Channels **1–2**: Master output (stereo)
+- Channels **3–4**: Headphones (cue/PFL) (stereo)
+
 ## Mapping Description
 
+```{figure} ../../_static/controllers/numark_mixtrack_pro.png
+   :align: center
+   :width: 100%
+   :figwidth: 100%
+   :alt: Numark Mixtrack Pro (schematic view)
+   :figclass: pretty-figures
 
-```{figure-md}
-:align: center
-
-<img src="../../_static/controllers/numark_mixtrack_pro.png" alt="Numark Mixtrack Pro (schematic view)" class="pretty-figures" width="100%">
-
-
-Numark Mixtrack Pro (schematic view)
-
+   Numark Mixtrack Pro (schematic view)
 ```
-1.  **USB:** This USB connection sends and receives control information to/from a connected computer.
-2.  **CHANNEL TREBLE:** Adjusts the high (treble) frequencies of the corresponding channel.
-3.  **CHANNEL MID:** Adjusts the mid-range frequencies of the corresponding channel.
-4.  **CHANNEL BASS:** Adjusts the low (bass) frequencies of the corresponding channel.
-5.  **CUE:** Sends pre-fader audio to the Cue Channel for headphone monitoring.
-6.  **CUE GAIN:** Adjusts the audio level of the Cue channel.
-7.  **CUE MIX:** Turn to mix between Cue and Program in the Headphone channel. When all the way to the left, only channels routed to CUE will be heard. When all the way right, only the Program mix
-    will be heard.
-8.  **BROWSE KNOB:** Turn this knob to scroll through lists of tracks / library. When a file is selected, press the knob to load the currently highlighted song into the first stopped deck.
-9.  **BACK:** This button will switch the Browse Knob to scroll into the track list (FILE LED will illuminate) or into the library section (FOLDER LED will illuminate).
-10. **LOAD A / LOAD B:** Press one of these buttons while a track is selected to assign it to Deck A or Deck B, respectively.
-    **\*Only if the track is paused. Put the pitch in 0% at load** *(without mattering where the slider is)*.
-11. **CHANNEL FADER:** Adjusts the audio level on the corresponding channel.
-12. **MASTER FADER:** Adjusts the output volume of the Program mix.
-13. **CROSSFADER:** Blends audio playing between Decks A and B. Sliding this to the left plays Deck A and sliding to the right plays Deck B.
-14. **JOG WHEEL:** When the deck is playing, the JOG WHEEL will bend the track’s pitch. When the SCRATCH button is on, touching the top of the JOG WHEEL will scratch the selected track **(can do
-    backspin effect)**, and touching the border of the JOG WHEEL will bend the track’s pitch. When the deck is not playing, rotating the JOG WHEEL will scan through the track.
-15. **SCRATCH:** Turns Scratch Mode on or off. If Scratch Mode is on, the button will light up and the JOG WHEEL will scratch like a turntable when you spin it.
-16. **PLAY / PAUSE:** Starts or resumes playback if the Deck is paused. Pauses playback if the Deck is playing. LED ON when playing. LED OFF when stopped.
-17. **STUTTER:** Adjust BeatGrid in the correct place (useful to sync well).
-    **\*LED Blink at each Beat** *of the grid.*
-18. **CUE:** The CUE button will return and pause the track at the last set cue point. For temporary play of the cue point, you can hold down the CUE button. The track will play for as long as the
-    button is held down and will return to the cue point once it has been released (Until it has been pressed PLAY before release CUE, then playback will continue). LED ON when stopped. LED OFF when
-    playing.
-    **\*LED Blink at each Beat in the last 30 seconds of song.
-    \*Don’t set Cue accidentally at the end of the song (return to the latest cue).**
-19. **SYNC:** Automatically matches the corresponding Deck’s tempo and phase with the other Deck.
-    **\*If the other deck is stopped, only sync tempo (not phase).
-    \*LED Blink at Clip Gain** *(Peak indicator).*
-    \*\*\*Pressing DELETE** *before SYNC: Set Pitch to 0%.*
-20. **PITCH FADER:** Controls the track’s playback speed. An LED next to the fader will light up when set at 0%.
-    **\* Pitch slide are inverted, to match with the screen** *(Up: +, Down: -, otherwise is very confusing).
-    \*\*\* Soft-takeover to prevent sudden wide parameter changes\*\*when the on-screen control diverges from a hardware control. The control will have no effect until the position is close to that
-    of the software, at which point it will take over and operate as usual.*
-21. **PITCH BEND ( + / – ):** Press or hold down either of these buttons to temporarily adjust the track’s playback speed. When released, the track playback will return to the speed designated by the
-    PITCH FADER.
-22. **KEYLOCK:** This feature allows you to change the speed of the song without changing the key.
-23. **HOT CUE BUTTONS (1-3):** Assigns a Cue Point or returns the track to that Cue Point. When a HOT CUE BUTTON is unlit, you can assign a Cue Point by pressing it at the desired point in your track.
-    Once it is assigned, the HOT CUE BUTTON will light. To return to that Cue Point, simply press it.
-    **\*Pressing DELETE** before HOT CUE: Clear Hotcue.
-24. **DELETE:** Press this to enable second functions to some buttons (LED on). On having pressed another button, it is deactivated and LED turn off. Combinations:
-    **Delete + EFFECT:** Brake Effect (maintain pressed). Flanger Delay (Left. EFFECT CONTROL): Adjust the speed of Brake.
-    **Delete + HOTCUE:** Clear Hotcue.
-    **Delete + RELOOP:** Clear Loop.
-    **Delete + MANUAL:** Set Quantize ON (for best manual loop) or OFF.
-    **Delete + SYNC:** Set Pitch to 0%.
-25. **EFFECT:** Activate / deactivate Flanger. SELECT modify the Depth and LEFT. EFFECT CONTROL change the Delay.
-    **\*Pressing DELETE** before EFFECT: Brake (maintain pressed). Adjust Speed with Flanger Delay (Left. EFFECT CONTROL).
-26. **EFFECT SELECT:** Modify the Depth of Flanger effect, which will be displayed in the software.
-27. **LEFT EFFECT CONTROL:** Modify the Depth of Flanger effect, which will be displayed in the software.
-    **\*Used for change the speed of Brake effect too.
-    RIGHT EFFECT CONTROL:** Gain control of the deck (up to clip).
-28. **MODE:** Press this to switch between Autoloop Mode and Manual Mode, which changes the functions of the LOOP CONTROL buttons.
-    **\*Pressing DELETE** before MODE: Set Quantize ON (for best manual loop), or OFF.
-    **Autoloop Mode (LED ON)**:
-    • 1/2 X: Press this to halve the length of the loop.
-    • 1 BAR: Press this to set a 4 beat loop automatically and enable it (LED ON). **Press again to exit loop**.
-    • 2 X: Press this to double the length of the loop.
-    **Manual Mode (LED OFF)**:
-    • IN: Press this to set a “Loop In” point where your loop will begin (LED ON).
-    • OUT: Press this to set a “Loop Out” point where your loop will end, and enable it (LED ON).
-    • RELOOP: If the Deck is already looping when you press it (LED ON), exit loop. If not, jump to the start of the loop and enable it. (If no loop is set, nothing will happen.)
-    **\*Pressing DELETE** before RELOOP: Clear Loop.
-29. **OUTPUT 1** (RCA): This stereo RCA connection will output the main mix from your computer. Please use a stereo RCA cable to connect this output to a powered speaker or amplifier system.
-30. **OUTPUT 2** (RCA): This stereo RCA connection will output the Cue Channel from your computer for monitoring purposes. Please note that the Cue Channel is also output through the HEADPHONES output
-    on the front panel.
-31. **HEADPHONES:** This stereo 1/4" output will output the signal being routed to the Cue Channel.
-32. **MIC GAIN:** This knob controls the microphone level being sent to the main mix.
-33. **MIC THROUGH:** This is a 1/4" microphone input. The signal from this input will be sent directly to the main mix.
 
-## Known problems
+See the tables below for controls descriptions.
 
+### Misc
 
--  The pitch on the controller has a very short run. Thus, having it configured as a +10/-10 (or more) is tricky because you will get a very low pitch precision. Configuring it as +8/-8 (Mk2 style) is
-   highly recommended.
--  Each slide/knob needs to be moved on Mixxx startup to match levels with the Mixxx UI.
+| # | Name | Function |
+| --- | --- | --- |
+| 1 | **USB** | Sends and receives control information between the controller and the computer. |
+| 8-9 | **BROWSE** / **BACK** | Turn and press. Turn the knob to scroll through tracks in the library.<br><br>In File mode, press to load the highlighted track into the first stopped deck.<br>In Folder mode, scroll library, press to unfold item.<br><br>**BACK** toggles the browse knob between folder navigation and track list modes (indicated by the FOLDER or FILE LEDs). |
+| 10 | **LOAD A** / **LOAD B** | Loads the selected track into Deck 1 (A) or Deck 2 (B).<br><br>May only work if the deck is stopped, depending on {menuselection}`Preferences --> Deck --> Loading a track, when deck is playing`.<br>Resets rate/pitch to 0% on load (regardless of slider position). |
+| 12 | **MASTER GAIN** fader | Controls the overall output volume. |
+| 13 | **CROSSFADER** | Blends audio between Decks 1 and 2. |
+| 7 | **CUE MIX** | Blends cue and master signals in the headphone output.<br><br>Turn fully left to hear only the cue signal; fully right to hear only the master mix. |
+
+### Deck
+
+Each of those controls exists in both {term}`decks<deck>` and affects only the corresponding deck.
+
+| # | Name | Function |
+| --- | --- | --- |
+| 2-3-4 | **TREBLE** / **MID** / **BASS** | Adjusts the high / mid / low-frequency range of the channel.<br><br>*Advanced alternative mapping available at* {ref}`mapping-settings`. |
+| 5-6 | **CUE** (round button) / **CUE GAIN** | **CUE** (round button): "PFL". Sends pre-fader audio to the cue channel for headphone monitoring.<br><br>*Advanced alternative mapping available at* {ref}`mapping-settings`.<br><br>**CUE GAIN**: Adjusts the cue channel volume. |
+| 11 | **A GAIN** / **B GAIN** fader | Adjusts the channel volume. |
+| 14 | **JOG WHEEL** | While stopped: scrubs through the track.<br><br>With **SCRATCH** mode on: the top surface scratches (supports backspin); the edge nudges rate.<br>With **SCRATCH** mode off: nudges rate while playing.<br><br>*Advanced alternative mapping available at* {ref}`mapping-settings`. |
+| 15 | **SCRATCH** | Toggles Scratch Mode (LED on when active). |
+| 16 | **PLAY / PAUSE** | Starts or pauses playback.<br><br>LED on = playing; LED off = stopped.<br><br>*Advanced alternative mapping available at* {ref}`mapping-settings`. |
+| 17 | **STUTTER** | Repositions the BeatGrid for better synchronization.<br><br>*LED blinks at each beat of the grid.* |
+| 18 | **CUE** (rectangular button) | When paused: sets the cue point.<br>When playing: returns to the cue point and pauses.<br><br>Hold to play from the cue point temporarily; releasing returns to the cue point.<br>If **PLAY** is pressed before releasing, playback continues.<br><br>*LED blinks on beats during the last 30 seconds of the track.*<br>*Avoid setting cue points too close to the end of the track.* |
+| 19 | **SYNC** | Matches tempo and phase to the other deck.<br><br>*If the other deck is stopped, only tempo is synced (not phase).*<br>*LED acts as peak indicator.*<br><br>**SHIFT** *(24) +* **SYNC**: resets pitch to 0%. |
+| 20 | **RATE FADER** | Controls playback speed.<br><br>LED lights near 0%.<br><br>*Soft-takeover prevents sudden jumps when hardware/software values differ.* |
+| 21 | **PITCH BEND** (– / +) | Operation depends on {ref}`mapping-settings`. |
+| 22 | **KEYLOCK** | Preserve key (pitch) on playback speed changes. |
+| 23 | **HOT CUE BUTTONS** (1-3) | Printed as **EQ KILL**: **BASS**, **MID**, **TREBLE**.<br><br>Unlit: press to assign a hot cue 1, 2 and 3 at the current position.<br>Lit: press to jump to the stored cue point.<br><br>**SHIFT** *(24) +* **HOTCUE**: clears the hot cue. |
+| 24 | **SHIFT** | Also printed as **DELETE**, **VIEW**, **TICK**.<br><br>Enables secondary button functions (LED on).<br>Deactivates automatically after one use.<br><br>Combinations:<br><br>- **SHIFT** + **HOTCUE:** clears Hotcue.<br>- **SHIFT** + **MANUAL:** toggles Quantize ON/OFF.<br>- **SHIFT** + **RELOOP:** clears active loop (`loop_remove`).<br>- **SHIFT** + **SYNC:** resets pitch to 0%.<br><br>*Advanced Alternative Mapping is available at* {ref}`mapping-settings`. |
+
+### FX / Loop
+
+| # | Name | Function |
+| --- | --- | --- |
+| 25 | **EFFECT** | Toggle current FX on the current channel.<br><br>*Advanced Alternative Mapping is available at* {ref}`mapping-settings`. |
+| 26 | **EFFECT SELECT** | Turn to scroll through enabled effects, in Mixxx {menuselection}`Preferences --> Effects --> Visible effects`, and load on-the-fly.<br><br>Press to reset to default the *Quick Effect Super knob*.<br>On the left deck: press, hold, and turn to adjust the *Waveform Zoom*. |
+| 27 | **EFFECT CONTROLS** | **LEFT EFFECT CONTROL**: Adjusts the MetaKnob.<br><br>**RIGHT EFFECT CONTROL**: Adjusts Mix (dry/wet) knob for FX. |
+| 28 | **MODE** | Switches between **AUTO** Loop and **MANUAL** Loop modes.<br><br>**Auto Loop Mode (LED off):**<br>- **1/2**: creates a 1-beat loop or halves loop length.<br>- **1 BAR**: creates a 4-beat loop or exits the loop.<br>- **2X**: doubles loop length or reloop (exit with *OUT* button).<br><br>**Manual Mode (LED on):**<br>**SHIFT** *(24) + MODE: toggles Quantize (recommended for manual looping).*<br><br>- **IN**: sets loop start point.<br>- **OUT**: sets loop end point and activates loop.<br>- **RELOOP**: reactivates last loop or exits current *manual* loop.<br><br>*Panic or clear:* **SHIFT** *(24) +* **RELOOP**: clears loop (`loop_remove`).<br><br>*Advanced alternative mapping available at* {ref}`mapping-settings`. |
+
+(mapping-settings)=
+
+## Mapping Settings
+
+Check in Mixxx: {menuselection}`Preferences --> Controllers --> MixTrack Pro --> Mapping Settings`.
+
+The following advanced or alternative mappings are available:
+
+- **Play/Pause performs Brake and Soft Start when “SCRATCH LED” is on.**
+   *New in Mixxx 2.6.*
+
+- **Edit Loop by Touch-Wheel:** If Scratch LED is off and a loop is active, touching the wheel top, then rotate forward for starting the editing of Loop-IN or rotate backward for Loop-OUT point.
+
+- **PITCH BEND buttons:** follow options available.
+
+    - Rate temp up/down: fine temporarily adjusts playback speed (press and hold).
+    - Beat jump *(Default)*: beat jump, value by Mixxx. Hold + Wheel for fast moving on track.
+    - Pitch-Key up/down: changes key of track.
+
+- **Quick Effect Super knob on MID knob:** Enables the Quick-Effect super knob (Filter by default) on the MID knob when this modifier is active.
+
+   Options:
+
+    - None (disabled)
+    - CUE (PFL) *(default)*
+    - SHIFT (VIEW / TICK / DELETE)
+    - EFFECT
+
+- **Scratch Sensibility:** *default* 600.
+
+## Known Problems
+
+- The pitch faders on the controller have a very short run, making high-range (+/–10%) adjustments less precise. A ±8% range is recommended.
+- Knobs and sliders may need to be moved after Mixxx startup to synchronize hardware and software positions.
+
+## Compatibility
+
+- Works on Windows, macOS, and Linux.
+- USB Audio Class compliant (no driver required on macOS or Linux).
+- Tested with Mixxx 2.6+.
+- For Mixxx 2.5, use `mixxxVersion="2.5+"` in the XML; Mixxx ≥ 2.6 features are not available.
+
+## Credits
+
+- 2010 - [Matteo](https://mixxx.discourse.group/u/matteo), {ref}`Numark Mixtrack <numark-mixtrack>` Mapping Script Functions
+- 2011 - James Ralston
+- 2011 - [Darío José Freije](https://www.dariofreije.com/)
+- 2024 - [Josh Patten](https://github.com/joshpatten) with [PR 12948](https://github.com/mixxxdj/mixxx/pull/12948)
+- 2025 - [Vespadj](https://mixxx.discourse.group/u/vespadj)
