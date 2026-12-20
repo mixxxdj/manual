@@ -556,7 +556,7 @@ Any control listed above for :mixxx:cogroupref:`[ChannelN]` will work for a samp
    Fast rewind (REW)
 
    :range: binary
-   :feedback: << button
+   :feedback: Waveform and GUI button
 
 
 .. mixxx:control:: [ChannelN],bpmlock
