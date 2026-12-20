@@ -306,7 +306,7 @@ def tabs(count: int) -> str:
 
 
 def group_var(name: str) -> str:
-    return re.sub(r"[\[\]\_]", "", name) + "Control"
+    return re.sub(r"[^0-9A-Za-z]", "", name) + "Control"
 
 
 def replace_dynamics(name: str) -> tuple[str, int]:

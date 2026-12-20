@@ -80,8 +80,10 @@ jobs:
           cp ../manual/build/mixxx-controls.d.ts res/controllers/mixxx-controls.d.ts
           git add res/controllers/mixxx-controls.d.ts
 
-          # Run pre-commit to format and stage
-          pre-commit run --files res/controllers/mixxx-controls.d.ts || true
+          # Run pre-commit to format and stage. The first run fails if a hook
+          # modified the file, so only a failing second run is a real error
+          pre-commit run --files res/controllers/mixxx-controls.d.ts \
+            || pre-commit run --files res/controllers/mixxx-controls.d.ts
           git add res/controllers/mixxx-controls.d.ts
 
           if git diff --cached --quiet; then
