@@ -3107,11 +3107,15 @@ Some controls (like volume, mute, and VU meters) are shared between decks and st
                    [PreviewDeckN],sync_key
                    [SamplerN],sync_key
 
-   :feedback: Key value widget
+   Tap to match this deck to the other deck's key. Key sync ends off. Hold to
+   leave key sync on. Both decks need a detected key.
 
-   Match musical key.
+   :range: binary
+   :feedback: Key button stays lit while key sync is on.
 
    .. versionadded:: 2.0.0
+   .. versionchanged:: 2.7.0
+      A tap matches once and leaves key sync off. A hold leaves key sync on.
 
 
 .. mixxx:control:: [ChannelN],track_color
