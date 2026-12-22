@@ -9,6 +9,16 @@
 Changelog
 =========
 
+.. _v2-6-1:
+
+`2.6.1 <https://github.com/mixxxdj/mixxx/milestone/52>`__ (2026-12-22)
+--------------------------------------------------------------------------
+
+
+* Library: Revert "Tracks: don't reselect when sorting" `#17762 <https://github.com/mixxxdj/mixxx/pull/17762>`__
+* Library: fix(widget): guard null track model in WTrackTableView::initTrackMenu `#17763 <https://github.com/mixxxdj/mixxx/pull/17763>`__
+* Effects: Fix Tremolo crash when the beat length is zero `#17759 <https://github.com/mixxxdj/mixxx/pull/17759>`__
+
 .. _v2-6-0:
 
 `2.6.0 <https://github.com/mixxxdj/mixxx/milestone/44>`__ (2026-12-21)
