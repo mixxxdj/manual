@@ -91,7 +91,7 @@ This will automatically select the Compact deck (underlined and bolded). If you 
 The deck section allows you to control everything relating to a virtual
 turntable :term:`deck`. We are going to break this down into sections.
 
-.. hint:: You can clone a loaded deck (copying its track, play state, playback position, rate, and key) by dragging from one deck's track display, waveform, overview, cover art, or spinny onto another deck.
+.. hint:: You can clone a loaded deck (copying its track, play state, playback position, rate, and key) by dragging from one deck's track display, waveform, overview, cover art, or spinny onto another deck. You can also enable :guilabel:`Double-press Load button to clone playing track` in :menuselection:`Preferences --> Decks` to create a playing clone of the first playing deck by double-tapping a Load button on a controller or keyboard.
 
 .. _interface-track-info:
 
@@ -887,7 +887,7 @@ Playing Hotcues
 * **While stopped**: Tap a hotcue button to cause the track to instantly jump to
   the location of the hotcue and start playing as long as the button is pressed.
   Press the :ref:`Play <control-keyboard>` keyboard shortcut while the hotcue
-  button is pressed to continue playback, then release the hotcue button.
+  button is pressed to continue playback, then release the hotcue button. You can also drag a main Cue or Hotcue button and drop it onto the :guilabel:`Play` button to latch playback.
 
 Highlighting Hotcues
 ^^^^^^^^^^^^^^^^^^^^
