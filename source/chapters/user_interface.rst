@@ -91,6 +91,8 @@ This will automatically select the Compact deck (underlined and bolded). If you 
 The deck section allows you to control everything relating to a virtual
 turntable :term:`deck`. We are going to break this down into sections.
 
+.. hint:: You can clone a loaded deck (copying its track, play state, playback position, rate, and key) by dragging from one deck's track display, waveform, overview, cover art, or spinny onto another deck.
+
 .. _interface-track-info:
 
 Track Information Display
@@ -898,6 +900,11 @@ opened by right-clicking either the hotcue button or the hotcue marker in the
 waveform overview.
 
 .. hint:: Mixxx allows :ref:`customizing the color palette <configuration-colors-palette>` and :ref:`bulk replacing hotcue colors <configuration-colors-replace>`.
+
+Swapping Hotcues
+^^^^^^^^^^^^^^^^
+
+You can move a hotcue to an empty slot or swap two assigned hotcues by dragging and dropping one hotcue button onto another. Hold :kbd:`Shift` while dragging to swap hotcues without triggering hotcue playback or preview.
 
 Deleting Hotcues
 ^^^^^^^^^^^^^^^^
