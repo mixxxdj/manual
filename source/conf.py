@@ -111,6 +111,10 @@ smv_latest_version = r"2.5"
 smv_outputdir_format = "{config.version}/{config.language}"
 notfound_urls_prefix = "/2.5/en/"
 
+# Canonical URL for SEO: ensures search engines always prefer the latest
+# version of each page, preventing older releases from appearing in results.
+html_baseurl = "https://manual.mixxx.org/latest/{}/".format(language)
+
 # Directories in which to search for additional message catalogs (see language),
 # relative to the source directory. The directories on this path are searched
 # by the standard gettext module.
@@ -473,6 +477,8 @@ linkcheck_ignore = [
     # Ignore yaeltex.com because Cloudflare blocks CI runners by IP range
     # with 403, even with a browser User-Agent. The link is valid.
     r"^https://yaeltex.com",
+    # Hercules sites serve a Cloudflare challenge (403) to non-browser clients.
+    r"^https?://(www|support|ts)\.hercules\.com/",
 ]
 
 # Avoid freezing during linkcheck
