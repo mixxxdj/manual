@@ -7,6 +7,7 @@ It has been discontinued and succeeded by the {ref}`Numark Mixtrack 3 <numark-mi
 
 -  [Manufacturer’s product page](https://www.numark.com/product/mixtrack)
 -  [Forum thread](https://mixxx.discourse.group/t/numark-mixtrack/10918)
+-  Note: the mapping of {ref}`Numark Mixtrack Pro <numark-mixtrack-pro>` was upgraded in 2025.
 
 :::{versionadded} 1.8.2
 :::
