@@ -159,6 +159,10 @@ Glossary of Terms
      :term:`phase` (if :term:`quantization` is enabled) in order to stay in
      :term:`sync` with other decks that are in sync lock mode.
 
+   key sync
+     Key sync stays on after you hold the key button. A tap matches the
+     :term:`key` once and leaves key sync off.
+
    rate
      The speed at which a track is played back, usually expressed in terms of a
      percentage of the speed relative to the tracks normal rate. Often while
