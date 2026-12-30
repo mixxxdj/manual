@@ -105,11 +105,11 @@ supported_languages = {
 smv_tag_whitelist = r"^$"
 smv_branch_whitelist = r"^(main|(\d+)\.(\d+))$"
 smv_remote_whitelist = r"^origin$"
-# Mark all branches in the form "N.M" as released except "2.6"
-smv_released_pattern = r"^.*/(?!2\.6)(\d+)\.(\d+)$"
-smv_latest_version = r"2.5"
+# Mark all branches in the form "N.M" as released except "2.7"
+smv_released_pattern = r"^.*/(?!2\.7)(\d+)\.(\d+)$"
+smv_latest_version = r"2.6"
 smv_outputdir_format = "{config.version}/{config.language}"
-notfound_urls_prefix = "/2.5/en/"
+notfound_urls_prefix = "/2.6/en/"
 
 # Canonical URL for SEO: ensures search engines always prefer the latest
 # version of each page, preventing older releases from appearing in results.
