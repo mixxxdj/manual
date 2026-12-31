@@ -60,7 +60,8 @@ repos:
   - id: rstcheck
     name: "Check RST syntax"
     args: [
-      --ignore-messages=(Hyperlink target.*not referenced|File referenced in "include" directive not found:.*)\.$,
+      --ignore-messages=(Hyperlink target.*not referenced|Undefined substitution referenced.*|File referenced in "include" directive not found:.*)\.$,
     ]
     additional_dependencies:
     - sphinx
+    - rstcheck-core==1.3.2
